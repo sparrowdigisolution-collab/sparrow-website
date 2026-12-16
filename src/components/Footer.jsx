@@ -28,7 +28,7 @@ export default function Footer({ onOpenContact, onNavigate }) {
               </div>
               <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-sky-400 shrink-0" />
-                <span>Call / WhatsApp: <a href="tel:8421477238" className="hover:underline text-sky-300">8421477238</a> / <a href="tel:9022454300" className="hover:underline text-sky-300">9022454300</a></span>
+                <span>Call / WhatsApp: <a href="tel:8421477238" className="hover:underline text-sky-300">8421477238</a> / <a href="tel:8806413189" className="hover:underline text-sky-300">8806413189</a></span>
               </div>
               <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-sky-400 shrink-0" />

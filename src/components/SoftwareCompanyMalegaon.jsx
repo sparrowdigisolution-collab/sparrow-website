@@ -56,7 +56,7 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
           "name": "How can I start a software project with Sparrow IT & Digital Solutions?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can contact our team directly via phone (+91 8421477238 / +91 9022454300), email (sparrowitdigitalsolutions@gmail.com), or submit an inquiry using our online form to schedule a free technical consultation."
+            "text": "You can contact our team directly via phone (+91 8421477238 / +91 8806413189), email (sparrowitdigitalsolutions@gmail.com), or submit an inquiry using our online form to schedule a free technical consultation."
           }
         }
       ]
@@ -89,7 +89,7 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
     { q: 'Does Sparrow develop native mobile apps for Android and iOS?', a: 'Yes, we design and build cross-platform and native mobile applications for Android and iOS devices, featuring real-time data sync, user authentication, and secure payment integrations.' },
     { q: 'Can Sparrow build ERP or CRM software for my business?', a: 'Definitely. We specialize in custom ERP software development, CRM workflow automation, and multi-role administrative dashboards.' },
     { q: 'Does Sparrow provide ongoing software maintenance and support?', a: 'Yes, we provide continuous technical support, software updates, security patches, and cloud server monitoring for all systems we deploy.' },
-    { q: 'How can I start a software project with Sparrow IT & Digital Solutions?', a: 'You can contact our team directly via phone (+91 8421477238 / +91 9022454300), email (sparrowitdigitalsolutions@gmail.com), or submit an online inquiry.' },
+    { q: 'How can I start a software project with Sparrow IT & Digital Solutions?', a: 'You can contact our team directly via phone (+91 8421477238 / +91 8806413189), email (sparrowitdigitalsolutions@gmail.com), or submit an online inquiry.' },
   ];
 
   return (

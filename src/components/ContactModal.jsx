@@ -207,7 +207,7 @@ export default function ContactModal({ isOpen, onClose, initialService = '' }) {
                         <div>
                           <div className="font-semibold text-slate-900">Phone / WhatsApp</div>
                           <div><a href="tel:8421477238" className="hover:underline text-blue-700 font-bold">8421477238</a></div>
-                          <div><a href="tel:9022454300" className="hover:underline text-blue-700 font-bold">9022454300</a></div>
+                          <div><a href="tel:8806413189" className="hover:underline text-blue-700 font-bold">8806413189</a></div>
                         </div>
                       </div>
 

@@ -57,7 +57,7 @@ export default function FinalCTA({ onOpenContact }) {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
               <div className="p-3 rounded-xl bg-blue-950/70 border border-blue-800">
                 <div className="font-mono text-[10px] text-blue-300">PHONE CONTACT</div>
-                <div className="font-bold text-white mt-0.5">8421477238 / 9022454300</div>
+                <div className="font-bold text-white mt-0.5">8421477238 / 8806413189</div>
               </div>
 
               <div className="p-3 rounded-xl bg-blue-950/70 border border-blue-800">
