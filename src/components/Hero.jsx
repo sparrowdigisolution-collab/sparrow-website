@@ -1,7 +1,8 @@
 import React, { useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Play } from 'lucide-react';
-import heroVideo from '../assets/video.mp4';
+import heroVideo from '../assets/sparrow-hero.mp4';
+import heroPoster from '../assets/sparrow-hero-poster.webp';
 import LetsTalkButton from './LetsTalkButton';
 
 export default function Hero({ onOpenContact }) {
@@ -21,53 +22,57 @@ export default function Hero({ onOpenContact }) {
   };
 
   return (
-    <section className="relative pt-32 pb-20 bg-gradient-to-b from-[#0B3392] via-[#0D40B3] to-[#0A2E85] text-white overflow-hidden">
-      {/* Background Subtle Glow */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[750px] h-[750px] bg-blue-500/20 rounded-full blur-[140px] pointer-events-none" />
+    <section className="relative pt-36 pb-24 bg-[#f6efe2] text-[#1a110a] overflow-hidden">
+      {/* Flyer-style gold swooshes */}
+      <svg className="absolute inset-0 w-full h-full pointer-events-none" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="swoosh" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#e9c06a" stopOpacity="0.55" />
+            <stop offset="1" stopColor="#b8862b" stopOpacity="0.05" />
+          </linearGradient>
+        </defs>
+        <path d="M-40 520 C 180 180, 520 40, 760 -40 L 520 -40 C 300 60, 80 240, -40 420 Z" fill="url(#swoosh)" />
+        <path d="M1480 300 C 1220 340, 1100 620, 760 900 L 1480 900 Z" fill="url(#swoosh)" />
+        <path d="M-40 760 C 300 640, 700 880, 1480 560" fill="none" stroke="#c9a04a" strokeOpacity="0.35" strokeWidth="1.5" />
+      </svg>
 
       <div className="site-container relative z-10 text-center space-y-7">
-        {/* Haptiq Style Italic Quote */}
         <motion.p
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.4 }}
-          className="text-2xl sm:text-3xl font-serif italic text-blue-100"
+          className="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.35em] text-[#8a6420]"
         >
-          “Let me get back to you.”
+          Innovate &nbsp;·&nbsp; Automate &nbsp;·&nbsp; Grow
         </motion.p>
 
-        {/* Haptiq Style Massive Headline */}
         <motion.h1
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.08] max-w-4xl mx-auto text-white"
+          className="text-4xl sm:text-6xl lg:text-[4.5rem] font-semibold leading-[1.06] max-w-4xl mx-auto text-[#1a110a]"
         >
-          Technology That Moves Your Business <span className="text-[#38BDF8]">Forward.</span>
+          Technology That Moves Your Business <span className="text-[#b8862b]">Forward.</span>
         </motion.h1>
 
-        {/* Brand & Regional Supporting Copy */}
+        <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }} className="mx-auto h-0.5 w-20 bg-[#b8862b]" />
+
         <motion.p
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
-          className="text-base sm:text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed font-normal"
+          className="text-base sm:text-xl text-[#4a3c2d] max-w-3xl mx-auto leading-relaxed font-normal"
         >
           Sparrow IT &amp; Digital Solutions is a software and digital solutions company based in Malegaon, Maharashtra. We engineer custom web applications, mobile platforms, enterprise software, and digital growth engines for ambitious businesses across Maharashtra and beyond.
         </motion.p>
 
-        {/* Centered Haptiq Style Let's talk Button */}
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.3 }}
           className="flex items-center justify-center pt-2"
         >
-          <LetsTalkButton
-            onClick={() => onOpenContact()}
-            label="Let's talk"
-            size="md"
-          />
+          <LetsTalkButton onClick={() => onOpenContact()} label="Get in Touch" size="lg" />
         </motion.div>
 
         {/* Hero Video Container (Preloads First Frame On Mobile - No Black Box) */}
@@ -77,11 +82,13 @@ export default function Hero({ onOpenContact }) {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="pt-8 max-w-5xl mx-auto"
         >
-          <div className="relative rounded-2xl overflow-hidden aspect-video bg-slate-900 shadow-2xl flex items-center justify-center group cursor-pointer" onClick={togglePlay}>
+          <div className="relative rounded-2xl overflow-hidden aspect-video bg-[#1a110a] shadow-[0_30px_70px_-20px_rgba(26,17,10,0.45)] ring-1 ring-[#b8862b]/30 flex items-center justify-center group cursor-pointer" onClick={togglePlay}>
             <video
               ref={videoRef}
-              src={`${heroVideo}#t=0.001`}
-              preload="auto"
+              src={heroVideo}
+              poster={heroPoster}
+              preload="metadata"
+              aria-label="Sparrow brand film: a sparrow flies past websites, mobile apps, business dashboards and digital marketing"
               playsInline
               autoPlay={false}
               controls={isPlaying}

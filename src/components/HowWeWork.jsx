@@ -22,20 +22,20 @@ export default function HowWeWork({ onOpenContact }) {
   ];
 
   return (
-    <section id="how-we-work" className="py-24 bg-gradient-to-b from-[#E6F0FF] via-[#2563EB] to-[#0A2E80] text-white relative overflow-hidden">
+    <section id="how-we-work" className="py-24 bg-[#f6efe2] text-[#1a110a] relative overflow-hidden">
       <div className="site-container relative z-10 space-y-16">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/80 border border-blue-300/40 text-sky-200 text-xs font-mono font-bold uppercase tracking-widest shadow-md">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-blue-300/40 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-widest shadow-md">
             HOW WE WORK
           </div>
 
-          <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+          <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#1a110a] leading-tight">
             Turning traffic into revenue. <br />
-            Turning ideas into <span className="text-[#38BDF8]">scalable apps.</span>
+            Turning ideas into <span className="text-[#c9973a]">scalable apps.</span>
           </h2>
 
-          <p className="text-blue-100 text-base sm:text-lg leading-relaxed">
+          <p className="text-[#4a3c2d] text-base sm:text-lg leading-relaxed">
             A transparent, 3-step process engineered for predictable revenue growth and flawless software execution.
           </p>
         </div>
@@ -49,15 +49,15 @@ export default function HowWeWork({ onOpenContact }) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.15 }}
-              className="p-8 rounded-3xl bg-[#09224E]/90 border border-blue-400/30 text-white space-y-4 shadow-xl backdrop-blur-md hover:border-blue-300/60 transition-all text-left"
+              className="p-8 rounded-3xl bg-white border border-[#b8862b]/25 text-[#1a110a] space-y-4 shadow-lg hover:border-[#b8862b]/60 transition-all text-left"
             >
-              <div className="text-4xl font-extrabold font-mono text-sky-400">
+              <div className="text-4xl font-extrabold font-mono text-[#9a6b17]">
                 {step.num}
               </div>
-              <h3 className="text-xl font-bold text-white leading-snug">
+              <h3 className="text-xl font-bold text-[#1a110a] leading-snug">
                 {step.title}
               </h3>
-              <p className="text-blue-100 text-xs leading-relaxed">
+              <p className="text-[#4a3c2d] text-xs leading-relaxed">
                 {step.desc}
               </p>
             </motion.div>

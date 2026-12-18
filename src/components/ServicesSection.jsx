@@ -13,7 +13,7 @@ export default function ServicesSection({ onOpenContact }) {
       icon: Share2,
       badge: 'HIGH ROAS CAMPAIGNS',
       badgeBg: 'bg-blue-50 text-blue-700 border-blue-200',
-      iconBg: 'bg-blue-600 text-white',
+      iconBg: 'bg-blue-600 text-[#1a110a]',
       desc: 'Precision audience targeting, retargeting funnels, and high-converting video/image ad creatives designed to maximize ROAS.',
       deliverables: ['Custom Ad Strategy & Copywriting', 'A/B Creative Testing Engine', 'Pixel & CAPI Conversion Setup', 'Weekly ROAS & Lead Reporting'],
     },
@@ -22,8 +22,8 @@ export default function ServicesSection({ onOpenContact }) {
       title: 'Google Ads & PPC Marketing',
       icon: Search,
       badge: 'HIGH INTENT LEADS',
-      badgeBg: 'bg-emerald-50 text-emerald-700 border-emerald-200',
-      iconBg: 'bg-emerald-600 text-white',
+      badgeBg: 'bg-blue-50 text-blue-600 border-blue-50',
+      iconBg: 'bg-blue-600 text-white',
       desc: 'Search, Display, and Performance Max campaigns targeting customers with conversion-optimized landing pages.',
       deliverables: ['Keyword Bidding & Negative Match', 'Search & Performance Max Campaigns', 'Conversion API & Tag Manager', 'Cost-Per-Lead Optimization'],
     },
@@ -42,8 +42,8 @@ export default function ServicesSection({ onOpenContact }) {
       title: 'Brand Creatives & Design',
       icon: Sparkles,
       badge: 'HIGH IMPACT VISUALS',
-      badgeBg: 'bg-indigo-50 text-indigo-700 border-indigo-200',
-      iconBg: 'bg-indigo-600 text-white',
+      badgeBg: 'bg-blue-50 text-blue-600 border-blue-50',
+      iconBg: 'bg-blue-600 text-white',
       desc: 'High-converting ad graphics, video motion assets, and brand collateral that captivate attention and build consumer trust.',
       deliverables: ['Social Media & Ad Creative Bundles', 'Motion Graphic Ad Banners', 'Brand Identity Guidelines', 'Conversion Landing Page Designs'],
     },
@@ -65,8 +65,8 @@ export default function ServicesSection({ onOpenContact }) {
       title: 'Mobile App Development',
       icon: Smartphone,
       badge: 'ANDROID & IOS NATIVE',
-      badgeBg: 'bg-violet-50 text-violet-700 border-violet-200',
-      iconBg: 'bg-violet-600 text-white',
+      badgeBg: 'bg-blue-50 text-blue-600 border-blue-50',
+      iconBg: 'bg-blue-600 text-white',
       desc: 'Cross-platform and native mobile apps with intuitive interfaces, real-time push notifications, and offline data sync.',
       deliverables: ['React Native / Flutter Build', 'Play Store & App Store Publishing', 'User Auth & Payment Gateways', 'Push Notification Triggers'],
     },
@@ -76,7 +76,7 @@ export default function ServicesSection({ onOpenContact }) {
       icon: Cpu,
       badge: 'ENTERPRISE WORKFLOWS',
       badgeBg: 'bg-blue-50 text-blue-700 border-blue-200',
-      iconBg: 'bg-[#1866EC] text-white',
+      iconBg: 'bg-[#c9973a] text-[#1a110a]',
       desc: 'Tailored internal tools, inventory management software, and business workflow automation designed to streamline operations.',
       deliverables: ['Admin Dashboard Controls', 'Role-Based Access (RBAC)', 'Database Schema Architecture', 'Third-Party Software Sync'],
     },
@@ -95,7 +95,7 @@ export default function ServicesSection({ onOpenContact }) {
   const currentServices = activeTab === 'marketing' ? marketingServices : appDevServices;
 
   return (
-    <section id="services" className="py-24 bg-gradient-to-b from-[#0A2750] via-[#F4F8FF] to-white text-slate-900 relative overflow-hidden">
+    <section id="services" className="py-24 bg-[#f6efe2] text-slate-900 relative overflow-hidden">
       <div className="site-container relative z-10 space-y-12">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
@@ -106,7 +106,7 @@ export default function ServicesSection({ onOpenContact }) {
 
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
             Digital marketing &amp; custom software <br />
-            <span className="text-[#1866EC]">built under one roof.</span>
+            <span className="text-[#c9973a]">built under one roof.</span>
           </h2>
 
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
@@ -121,7 +121,7 @@ export default function ServicesSection({ onOpenContact }) {
               onClick={() => setActiveTab('marketing')}
               className={`px-6 py-2.5 rounded-lg font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-all cursor-pointer ${
                 activeTab === 'marketing'
-                  ? 'bg-[#1866EC] text-white shadow-md shadow-blue-600/30'
+                  ? 'bg-[#c9973a] text-[#1a110a] shadow-md shadow-blue-600/30'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
@@ -131,7 +131,7 @@ export default function ServicesSection({ onOpenContact }) {
               onClick={() => setActiveTab('appdev')}
               className={`px-6 py-2.5 rounded-lg font-extrabold text-xs sm:text-sm uppercase tracking-wider transition-all cursor-pointer ${
                 activeTab === 'appdev'
-                  ? 'bg-[#1866EC] text-white shadow-md shadow-blue-600/30'
+                  ? 'bg-[#c9973a] text-[#1a110a] shadow-md shadow-blue-600/30'
                   : 'text-slate-600 hover:text-slate-900'
               }`}
             >
@@ -169,7 +169,7 @@ export default function ServicesSection({ onOpenContact }) {
                       </span>
                     </div>
 
-                    <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight group-hover:text-[#1866EC] transition-colors">
+                    <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight group-hover:text-[#c9973a] transition-colors">
                       {svc.title}
                     </h3>
 
@@ -181,7 +181,7 @@ export default function ServicesSection({ onOpenContact }) {
                     <div className="space-y-2 pt-3 border-t border-slate-100">
                       {svc.deliverables.map((item, i) => (
                         <div key={i} className="flex items-center gap-2.5 text-xs text-slate-800 font-semibold">
-                          <CheckCircle2 className="w-4 h-4 text-[#1866EC] shrink-0" />
+                          <CheckCircle2 className="w-4 h-4 text-[#c9973a] shrink-0" />
                           <span>{item}</span>
                         </div>
                       ))}
@@ -192,7 +192,7 @@ export default function ServicesSection({ onOpenContact }) {
                   <div className="pt-1">
                     <button
                       onClick={() => onOpenContact(svc.title)}
-                      className="inline-flex items-center gap-2 text-xs font-bold text-[#1866EC] hover:text-blue-800 transition-colors cursor-pointer group/link"
+                      className="inline-flex items-center gap-2 text-xs font-bold text-[#c9973a] hover:text-blue-800 transition-colors cursor-pointer group/link"
                     >
                       <span>Inquire About {svc.title.split(' ')[0]}</span>
                       <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />

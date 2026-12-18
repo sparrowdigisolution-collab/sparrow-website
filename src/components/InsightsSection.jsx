@@ -33,7 +33,7 @@ Key Takeaways for Founders:
       title: 'When Should a Growing Business Move From Excel to Custom Software?',
       date: 'AUG 20, 2026',
       readTime: '6 min read',
-      color: 'bg-indigo-600',
+      color: 'bg-blue-600',
       summary: 'Identify the 5 critical operational warning signs indicating your spreadsheets are capping company growth.',
       content: `Spreadsheets like Microsoft Excel and Google Sheets are great for early-stage tracking. But as order volume increases, relying on manual spreadsheets creates severe operational friction.
 
@@ -75,7 +75,7 @@ Google penalizes slow websites. Every 1-second delay in page load time reduces m
       title: 'How to Choose a Software Development Partner: Key Criteria for Founders',
       date: 'AUG 12, 2026',
       readTime: '5 min read',
-      color: 'bg-emerald-600',
+      color: 'bg-blue-600',
       summary: 'Essential evaluation criteria for founders seeking reliable software engineering and transparent delivery.',
       content: `Selecting the wrong software vendor leads to missed deadlines, bloated budgets, and unmaintainable codebases. Here is a founder's checklist for evaluating a software engineering partner:
 
@@ -112,7 +112,7 @@ What Makes a Website Convert Visitors into Clients?
       title: 'How Manufacturers in Malegaon & Nashik Automate Inventory & Billing',
       date: 'AUG 04, 2026',
       readTime: '6 min read',
-      color: 'bg-violet-600',
+      color: 'bg-blue-600',
       summary: 'Real-world operational insights into how textile mills and distributors eliminate paper ledgers.',
       content: `Industrial hubs in Northern Maharashtra—such as powerloom units in Malegaon and manufacturing plants in Nashik—manage heavy daily dispatches of raw materials and finished goods.
 
@@ -169,22 +169,22 @@ How Custom ERP Software Solves Regional Bottlenecks:
   }, []);
 
   return (
-    <section id="insights" className="py-24 bg-gradient-to-b from-[#092347] via-[#08236B] to-[#051329] text-white">
+    <section id="insights" className="py-24 bg-[#fbf7ef] text-[#1a110a]">
       <div className="site-container space-y-16">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-200 text-xs font-mono font-bold uppercase tracking-wider">
-            <BookOpen className="w-3.5 h-3.5 text-sky-400" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+            <BookOpen className="w-3.5 h-3.5 text-[#9a6b17]" />
             <span>INSIGHTS &amp; ENGINEERING STRATEGY</span>
           </div>
 
-          <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+          <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#1a110a] leading-tight">
             Software, web &amp; growth <br />
-            <span className="text-[#38BDF8]">playbooks for founders.</span>
+            <span className="text-[#c9973a]">playbooks for founders.</span>
           </h2>
 
-          <p className="text-blue-100 text-base sm:text-lg leading-relaxed">
+          <p className="text-[#4a3c2d] text-base sm:text-lg leading-relaxed">
             Practical insights on custom software selection, web application architecture, and operational automation written by the Sparrow engineering team.
           </p>
         </div>
@@ -198,32 +198,32 @@ How Custom ERP Software Solves Regional Bottlenecks:
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: idx * 0.08 }}
-              className="p-7 rounded-3xl bg-blue-950/70 border border-blue-400/20 hover:border-sky-400/50 transition-all flex flex-col justify-between space-y-6 text-left group cursor-pointer"
+              className="p-7 rounded-3xl bg-white border border-[#b8862b]/25 hover:border-[#b8862b]/25 transition-all flex flex-col justify-between space-y-6 text-left group cursor-pointer"
               onClick={() => setSelectedArticle(art)}
             >
               <div className="space-y-4">
-                <div className="flex items-center justify-between text-xs font-mono text-sky-300">
-                  <span className="px-2.5 py-1 rounded-md bg-blue-900/60 border border-blue-400/20 font-bold uppercase tracking-wider">
+                <div className="flex items-center justify-between text-xs font-mono text-[#9a6b17]">
+                  <span className="px-2.5 py-1 rounded-md bg-white border border-[#b8862b]/25 font-bold uppercase tracking-wider">
                     {art.tag}
                   </span>
-                  <span className="flex items-center gap-1 text-blue-200/80">
+                  <span className="flex items-center gap-1 text-[#655644]/80">
                     <Clock className="w-3 h-3" />
                     <span>{art.readTime}</span>
                   </span>
                 </div>
 
-                <h3 className="text-xl font-extrabold text-white group-hover:text-sky-300 transition-colors leading-snug">
+                <h3 className="text-xl font-extrabold text-[#1a110a] group-hover:text-[#9a6b17] transition-colors leading-snug">
                   {art.title}
                 </h3>
 
-                <p className="text-xs sm:text-sm text-blue-100/90 leading-relaxed font-normal">
+                <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed font-normal">
                   {art.summary}
                 </p>
               </div>
 
-              <div className="pt-2 border-t border-blue-900/60 flex items-center justify-between text-xs font-mono text-sky-300 font-bold">
+              <div className="pt-2 border-t border-[#b8862b]/25 flex items-center justify-between text-xs font-mono text-[#9a6b17] font-bold">
                 <span>Read Full Insight</span>
-                <ArrowUpRight className="w-4 h-4 text-sky-400 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                <ArrowUpRight className="w-4 h-4 text-[#9a6b17] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </div>
             </motion.div>
           ))}
@@ -233,23 +233,23 @@ How Custom ERP Software Solves Regional Bottlenecks:
       {/* Article Detail Reading Modal */}
       <AnimatePresence>
         {selectedArticle && (
-          <div className="fixed inset-0 z-[99999] flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
+          <div className="fixed inset-0 z-[99999] flex items-center justify-center p-4 bg-white backdrop-blur-md">
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.95 }}
-              className="bg-blue-950 border border-blue-400/30 rounded-3xl max-w-3xl w-full p-6 sm:p-10 space-y-6 text-left relative max-h-[88vh] overflow-y-auto text-white shadow-2xl"
+              className="bg-white border border-[#b8862b]/25 rounded-3xl max-w-3xl w-full p-6 sm:p-10 space-y-6 text-left relative max-h-[88vh] overflow-y-auto text-[#1a110a] shadow-2xl"
             >
               <button
                 onClick={() => setSelectedArticle(null)}
-                className="absolute top-6 right-6 p-2 rounded-xl bg-blue-900 hover:bg-blue-800 border border-blue-400/30 text-white cursor-pointer"
+                className="absolute top-6 right-6 p-2 rounded-xl bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
 
               <div className="space-y-3">
-                <div className="flex items-center gap-3 text-xs font-mono text-sky-300">
-                  <span className="px-3 py-1 rounded-md bg-blue-900 border border-blue-400/30 font-bold">
+                <div className="flex items-center gap-3 text-xs font-mono text-[#9a6b17]">
+                  <span className="px-3 py-1 rounded-md bg-white border border-[#b8862b]/25 font-bold">
                     {selectedArticle.tag}
                   </span>
                   <span>{selectedArticle.date}</span>
@@ -257,22 +257,22 @@ How Custom ERP Software Solves Regional Bottlenecks:
                   <span>{selectedArticle.readTime}</span>
                 </div>
 
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-white leading-tight">
+                <h3 className="text-2xl sm:text-3xl font-extrabold text-[#1a110a] leading-tight">
                   {selectedArticle.title}
                 </h3>
               </div>
 
-              <div className="p-4 rounded-2xl bg-blue-900/40 border border-blue-400/20 text-xs sm:text-sm text-blue-100 font-medium leading-relaxed italic">
+              <div className="p-4 rounded-2xl bg-white border border-[#b8862b]/25 text-xs sm:text-sm text-[#4a3c2d] font-medium leading-relaxed italic">
                 "{selectedArticle.summary}"
               </div>
 
-              <div className="text-sm text-blue-100 leading-relaxed font-normal whitespace-pre-line space-y-4">
+              <div className="text-sm text-[#4a3c2d] leading-relaxed font-normal whitespace-pre-line space-y-4">
                 {selectedArticle.content}
               </div>
 
               {/* Interlinking CTA Section */}
-              <div className="pt-6 border-t border-blue-900/60 space-y-4">
-                <div className="text-xs font-mono text-sky-300 font-bold uppercase tracking-wider">
+              <div className="pt-6 border-t border-[#b8862b]/25 space-y-4">
+                <div className="text-xs font-mono text-[#9a6b17] font-bold uppercase tracking-wider">
                   Related Technology Services &amp; Hubs
                 </div>
 
@@ -283,7 +283,7 @@ How Custom ERP Software Solves Regional Bottlenecks:
                         setSelectedArticle(null);
                         onNavigate(selectedArticle.relatedService.path);
                       }}
-                      className="px-4 py-2 rounded-xl bg-blue-900/80 border border-blue-400/30 hover:border-sky-400 text-xs font-mono font-bold text-sky-200 hover:text-white transition-all cursor-pointer flex items-center gap-1.5"
+                      className="px-4 py-2 rounded-xl bg-white border border-[#b8862b]/25 hover:border-sky-400 text-xs font-mono font-bold text-[#9a6b17] hover:text-[#1a110a] transition-all cursor-pointer flex items-center gap-1.5"
                     >
                       <span>{selectedArticle.relatedService.name}</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -296,7 +296,7 @@ How Custom ERP Software Solves Regional Bottlenecks:
                         setSelectedArticle(null);
                         onNavigate(selectedArticle.relatedLocation.path);
                       }}
-                      className="px-4 py-2 rounded-xl bg-white/10 border border-white/20 hover:border-white/40 text-xs font-mono font-bold text-white transition-all cursor-pointer flex items-center gap-1.5"
+                      className="px-4 py-2 rounded-xl bg-white border border-[#b8862b]/25 hover:border-[#b8862b]/25 text-xs font-mono font-bold text-[#1a110a] transition-all cursor-pointer flex items-center gap-1.5"
                     >
                       <span>{selectedArticle.relatedLocation.name}</span>
                       <ArrowRight className="w-3.5 h-3.5" />

@@ -120,18 +120,18 @@ export default function NandgaonLocationPage({ onOpenContact, onNavigate }) {
   ];
 
   return (
-    <div className="pt-28 pb-20 bg-[#0A2540] text-slate-100 min-h-screen font-sans">
+    <div className="pt-28 pb-20 bg-[#f6efe2] text-slate-800 min-h-screen font-sans">
       <section className="site-container text-center space-y-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider">
-          <MapPin className="w-3.5 h-3.5 text-sky-400" />
-          <span>[ NANDGAON SERVICE AREA ]</span>
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+          <MapPin className="w-3.5 h-3.5 text-[#9a6b17]" />
+          <span>NANDGAON SERVICE AREA</span>
         </div>
 
-        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight max-w-4xl mx-auto">
-          Software &amp; Digital Solutions for Businesses in <span className="text-[#38BDF8]">Nandgaon</span>
+        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#1a110a] tracking-tight leading-tight max-w-4xl mx-auto">
+          Software &amp; Digital Solutions for Businesses in <span className="text-[#c9973a]">Nandgaon</span>
         </h1>
 
-        <p className="text-base sm:text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed font-normal">
+        <p className="text-base sm:text-xl text-[#4a3c2d] max-w-3xl mx-auto leading-relaxed font-normal">
           Sparrow is based in nearby Malegaon and partners with agricultural traders, retail merchants, and businesses in Nandgaon to build custom software, fast websites, and mobile apps.
         </p>
 
@@ -141,21 +141,21 @@ export default function NandgaonLocationPage({ onOpenContact, onNavigate }) {
       </section>
 
       <section className="mt-20 site-container">
-        <div className="p-8 sm:p-12 rounded-3xl bg-blue-950/70 border border-blue-400/30 text-left space-y-6">
-          <div className="flex items-center gap-2 text-xs font-mono text-sky-300 font-bold uppercase tracking-widest">
-            <Navigation className="w-4 h-4 text-sky-400" />
+        <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#b8862b]/25 text-left space-y-6">
+          <div className="flex items-center gap-2 text-xs font-mono text-[#9a6b17] font-bold uppercase tracking-widest">
+            <Navigation className="w-4 h-4 text-[#9a6b17]" />
             <span>AGRICULTURAL TRADE &amp; RETAIL MARKET</span>
           </div>
 
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1a110a]">
             Digital Solutions Built for Nandgaon’s Commercial Markets
           </h2>
 
-          <p className="text-blue-100 text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a3c2d] text-sm sm:text-base leading-relaxed">
             Nandgaon is an important agricultural market center with thriving commodity trade and retail activity. Businesses in Nandgaon require simple, reliable software tools to digitize daily ledgers, automate billing, and reach buyers beyond the local market.
           </p>
 
-          <p className="text-blue-100 text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a3c2d] text-sm sm:text-base leading-relaxed">
             Headquartered in neighboring Malegaon, Sparrow provides accessible, custom-engineered technology to Nandgaon businesses—backed by responsive regional support.
           </p>
         </div>
@@ -163,10 +163,10 @@ export default function NandgaonLocationPage({ onOpenContact, onNavigate }) {
 
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ SERVICES FOR NANDGAON BUSINESSES ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            SERVICES FOR NANDGAON BUSINESSES
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Technology Services Available in Nandgaon
           </h2>
         </div>
@@ -175,15 +175,15 @@ export default function NandgaonLocationPage({ onOpenContact, onNavigate }) {
           {nandgaonServices.map((item, i) => {
             const Icon = item.icon;
             return (
-              <div key={i} className="p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-4 hover:border-sky-400/50 transition-all flex flex-col justify-between">
+              <div key={i} className="p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-4 hover:border-[#b8862b]/25 transition-all flex flex-col justify-between">
                 <div className="space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-blue-900/80 border border-blue-400/30 flex items-center justify-center text-sky-400">
+                  <div className="w-12 h-12 rounded-2xl bg-white border border-[#b8862b]/25 flex items-center justify-center text-[#9a6b17]">
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-bold text-white">{item.title}</h3>
-                  <p className="text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">{item.desc}</p>
+                  <h3 className="text-xl font-bold text-[#1a110a]">{item.title}</h3>
+                  <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed font-normal">{item.desc}</p>
                 </div>
-                <button onClick={() => onNavigate(item.link)} className="pt-2 flex items-center gap-2 text-xs font-mono text-sky-300 font-bold hover:text-white transition-colors cursor-pointer">
+                <button onClick={() => onNavigate(item.link)} className="pt-2 flex items-center gap-2 text-xs font-mono text-[#9a6b17] font-bold hover:text-[#1a110a] transition-colors cursor-pointer">
                   <span>View Details</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </button>
@@ -195,22 +195,22 @@ export default function NandgaonLocationPage({ onOpenContact, onNavigate }) {
 
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ INDUSTRY FOCUS ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            INDUSTRY FOCUS
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Sectors We Serve in Nandgaon
           </h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {nandgaonSectors.map((w, i) => (
-            <div key={i} className="p-6 sm:p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-2">
-              <h3 className="text-lg font-bold text-white flex items-center gap-2">
-                <CheckCircle2 className="w-5 h-5 text-sky-400 shrink-0" />
+            <div key={i} className="p-6 sm:p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-2">
+              <h3 className="text-lg font-bold text-[#1a110a] flex items-center gap-2">
+                <CheckCircle2 className="w-5 h-5 text-[#9a6b17] shrink-0" />
                 <span>{w.sector}</span>
               </h3>
-              <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-7">{w.desc}</p>
+              <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-7">{w.desc}</p>
             </div>
           ))}
         </div>
@@ -218,40 +218,40 @@ export default function NandgaonLocationPage({ onOpenContact, onNavigate }) {
 
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider">
-            <HelpCircle className="w-3.5 h-3.5 text-sky-400" />
-            <span>[ NANDGAON FAQS ]</span>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+            <HelpCircle className="w-3.5 h-3.5 text-[#9a6b17]" />
+            <span>NANDGAON FAQS</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Frequently Asked Questions
           </h2>
         </div>
 
         <div className="space-y-4 max-w-4xl mx-auto">
           {faqs.map((faq, idx) => (
-            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-blue-950/60 border border-blue-400/20 space-y-3">
-              <h3 className="text-base sm:text-lg font-bold text-white flex items-start gap-3">
-                <span className="text-sky-400 font-mono text-sm shrink-0 mt-0.5">Q{idx + 1}.</span>
+            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-white border border-[#b8862b]/25 space-y-3">
+              <h3 className="text-base sm:text-lg font-bold text-[#1a110a] flex items-start gap-3">
+                <span className="text-[#9a6b17] font-mono text-sm shrink-0 mt-0.5">Q{idx + 1}.</span>
                 <span>{faq.q}</span>
               </h3>
-              <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-8">{faq.a}</p>
+              <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-8">{faq.a}</p>
             </div>
           ))}
         </div>
       </section>
 
       <section className="mt-20 site-container">
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#092B80] via-[#1866EC] to-[#0A2540] border border-blue-400/30 text-white text-center space-y-6 shadow-2xl">
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+        <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#b8862b]/25 text-[#1a110a] text-center space-y-6 shadow-2xl">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Build Software for Your Nandgaon Business
           </h2>
-          <p className="text-sm sm:text-base text-blue-100 max-w-xl mx-auto font-normal leading-relaxed">
+          <p className="text-sm sm:text-base text-[#4a3c2d] max-w-xl mx-auto font-normal leading-relaxed">
             Contact Sparrow IT &amp; Digital Solutions today to discuss your software and web requirements.
           </p>
 
-          <div className="p-4 rounded-2xl bg-blue-950/80 border border-blue-400/30 max-w-md mx-auto text-xs font-mono space-y-1">
-            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-sky-300 font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-sky-300 font-bold hover:underline">8806413189</a></div>
-            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-sky-300 font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
+          <div className="p-4 rounded-2xl bg-white border border-[#b8862b]/25 max-w-md mx-auto text-xs font-mono space-y-1">
+            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-[#9a6b17] font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-[#9a6b17] font-bold hover:underline">8806413189</a></div>
+            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-[#9a6b17] font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
           </div>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4">

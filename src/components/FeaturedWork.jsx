@@ -16,7 +16,7 @@ export default function FeaturedWork({ onOpenContact }) {
       impactDesc: 'Implemented React/Vite storefront with microservices backend API integration, resulting in 42% higher conversion rates.',
       tech: ['React', 'Node.js', 'Stripe API', 'Redis Cache', 'TailwindCSS'],
       results: ['Sub-800ms Average Load Time', '42% Higher Checkout Conversion', 'Zero Downtime Peak Sale Handling'],
-      gradient: 'from-[#121829] via-[#0F1322] to-[#181F38]',
+      gradient: 'from-[#1b120a] via-[#140d07] to-[#140d07]',
     },
     {
       id: '02',
@@ -27,7 +27,7 @@ export default function FeaturedWork({ onOpenContact }) {
       impactDesc: 'Replaced legacy manual spreadsheets with encrypted cloud portal, saving 120+ team hours per month across 4 regional offices.',
       tech: ['TypeScript', 'PostgreSQL', 'Docker', 'GraphQL', 'TailwindCSS'],
       results: ['120+ Hours Saved Monthly', '100% Audit Compliance', 'Real-time Cross-Office Data Sync'],
-      gradient: 'from-[#171329] via-[#110E20] to-[#221838]',
+      gradient: 'from-[#171329] via-[#140d07] to-[#221838]',
     },
     {
       id: '03',
@@ -38,12 +38,12 @@ export default function FeaturedWork({ onOpenContact }) {
       impactDesc: 'Crafted bespoke interactive design system with dynamic micro-interactions, resulting in 3x longer user session duration.',
       tech: ['React', 'Framer Motion', 'Headless CMS', 'Web Vitals Optimization'],
       results: ['3x Longer Average Session Time', '+160% Qualified Enterprise Leads', 'Lighthouse 99 Performance Rating'],
-      gradient: 'from-[#121A26] via-[#0D121B] to-[#162436]',
+      gradient: 'from-[#19110a] via-[#120c07] to-[#22170d]',
     },
   ];
 
   return (
-    <section id="work" className="py-28 bg-[#0E1017] relative border-t border-slate-800/80">
+    <section id="work" className="py-28 bg-[#fbf7ef] relative border-t border-[#b8862b]/25">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-16 gap-6">
@@ -54,15 +54,15 @@ export default function FeaturedWork({ onOpenContact }) {
             transition={{ duration: 0.6 }}
             className="max-w-2xl space-y-4"
           >
-            <div className="text-xs font-mono uppercase tracking-widest text-sky-400">
+            <div className="text-xs font-mono uppercase tracking-widest text-[#9a6b17]">
               PORTFOLIO SHOWCASE
             </div>
-            <h2 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              Selected <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-indigo-400">work.</span>
+            <h2 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#1a110a] leading-tight">
+              Selected <span className="text-[#b8862b]">work.</span>
             </h2>
           </motion.div>
 
-          <p className="text-slate-400 text-base max-w-md">
+          <p className="text-slate-600 text-base max-w-md">
             Explore representational solution architectures engineered to solve high-stakes commercial challenges.
           </p>
         </div>
@@ -78,33 +78,33 @@ export default function FeaturedWork({ onOpenContact }) {
               transition={{ duration: 0.5, delay: idx * 0.1 }}
               onClick={() => setSelectedProject(project)}
               data-cursor="VIEW →"
-              className="group cursor-pointer rounded-3xl p-7 bg-gradient-to-b from-[#121522] to-[#0E1018] border border-slate-800 hover:border-sky-500/40 shadow-xl transition-all duration-300 flex flex-col justify-between"
+              className="group cursor-pointer rounded-3xl p-7 bg-gradient-to-b from-[#171009] to-[#110b06] border border-[#b8862b]/25 hover:border-sky-500/40 shadow-xl transition-all duration-300 flex flex-col justify-between"
             >
               <div>
                 {/* Visual Thumbnail Box */}
-                <div className={`rounded-2xl p-6 bg-gradient-to-br ${project.gradient} border border-slate-800 mb-6 h-48 flex flex-col justify-between relative overflow-hidden group-hover:border-sky-500/30 transition-colors`}>
+                <div className={`rounded-2xl p-6 bg-gradient-to-br ${project.gradient} border border-[#b8862b]/25 mb-6 h-48 flex flex-col justify-between relative overflow-hidden group-hover:border-sky-500/30 transition-colors`}>
                   <div className="flex justify-between items-center">
-                    <span className="font-mono text-xs text-sky-400 font-bold">{project.id}</span>
-                    <span className="px-2.5 py-1 rounded-full bg-slate-900/90 border border-slate-800 text-[10px] font-mono text-slate-300">
+                    <span className="font-mono text-xs text-[#9a6b17] font-bold">{project.id}</span>
+                    <span className="px-2.5 py-1 rounded-full bg-white border border-[#b8862b]/25 text-[10px] font-mono text-slate-600">
                       {project.category}
                     </span>
                   </div>
 
-                  <div className="flex items-center justify-between text-slate-400 group-hover:text-white transition-colors">
+                  <div className="flex items-center justify-between text-slate-600 group-hover:text-[#1a110a] transition-colors">
                     <span className="text-xs font-mono">Interactive Blueprint</span>
-                    <ArrowUpRight className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform text-sky-400" />
+                    <ArrowUpRight className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform text-[#9a6b17]" />
                   </div>
                 </div>
 
-                <h3 className="text-xl font-bold text-white group-hover:text-sky-300 transition-colors mb-2">
+                <h3 className="text-xl font-bold text-[#1a110a] group-hover:text-[#9a6b17] transition-colors mb-2">
                   {project.title}
                 </h3>
-                <p className="text-slate-400 text-xs leading-relaxed mb-4">
+                <p className="text-slate-600 text-xs leading-relaxed mb-4">
                   {project.description}
                 </p>
               </div>
 
-              <div className="pt-4 border-t border-slate-800/80 flex items-center justify-between text-xs text-sky-400 font-semibold">
+              <div className="pt-4 border-t border-[#b8862b]/25 flex items-center justify-between text-xs text-[#9a6b17] font-semibold">
                 <span>View Case Breakdown</span>
                 <ArrowUpRight className="w-4 h-4" />
               </div>

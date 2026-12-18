@@ -216,20 +216,20 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
   const nearbyCities = ['Malegaon HQ', 'Nashik', 'Dhule', 'Manmad', 'Nandgaon', 'Yeola'];
 
   return (
-    <div className="pt-28 pb-20 bg-[#0A2540] text-slate-100 min-h-screen font-sans">
+    <div className="pt-28 pb-20 bg-[#f6efe2] text-slate-800 min-h-screen font-sans">
       
       {/* 1. Hero Section */}
       <section className="site-container text-center space-y-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider">
-          <MapPin className="w-3.5 h-3.5 text-sky-400" />
-          <span>[ MALEGAON SOFTWARE ENGINEERING HUB ]</span>
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+          <MapPin className="w-3.5 h-3.5 text-[#9a6b17]" />
+          <span>MALEGAON SOFTWARE ENGINEERING HUB</span>
         </div>
 
-        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight max-w-4xl mx-auto">
-          Software Development Company in <span className="text-[#38BDF8]">Malegaon</span>
+        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#1a110a] tracking-tight leading-tight max-w-4xl mx-auto">
+          Software Development Company in <span className="text-[#c9973a]">Malegaon</span>
         </h1>
 
-        <p className="text-base sm:text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed font-normal">
+        <p className="text-base sm:text-xl text-[#4a3c2d] max-w-3xl mx-auto leading-relaxed font-normal">
           Sparrow IT &amp; Digital Solutions engineers custom business software, internal tools, automated workflows, and enterprise dashboards tailored around your actual operational processes.
         </p>
 
@@ -237,7 +237,7 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
           <LetsTalkButton onClick={() => onOpenContact('Software Development in Malegaon')} label="Start Your Software Project" size="md" />
           <button
             onClick={() => onNavigate('/web-development-company-in-malegaon/')}
-            className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-xs uppercase tracking-wider transition-all cursor-pointer"
+            className="px-6 py-3 rounded-xl bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] font-semibold text-xs uppercase tracking-wider transition-all cursor-pointer"
           >
             Web Development Malegaon &rarr;
           </button>
@@ -246,23 +246,23 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
 
       {/* 2. Regional Footprint Section */}
       <section className="mt-20 site-container">
-        <div className="p-8 sm:p-10 rounded-3xl bg-blue-950/70 border border-blue-400/30 text-left space-y-5">
-          <div className="flex items-center gap-2 text-xs font-mono text-sky-300 font-bold uppercase tracking-widest">
-            <Navigation className="w-4 h-4 text-sky-400" />
+        <div className="p-8 sm:p-10 rounded-3xl bg-white border border-[#b8862b]/25 text-left space-y-5">
+          <div className="flex items-center gap-2 text-xs font-mono text-[#9a6b17] font-bold uppercase tracking-widest">
+            <Navigation className="w-4 h-4 text-[#9a6b17]" />
             <span>REGIONAL SOFTWARE PARTNER</span>
           </div>
 
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1a110a]">
             Custom Software Engineered for Malegaon &amp; Maharashtra Enterprises
           </h2>
 
-          <p className="text-blue-100 text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a3c2d] text-sm sm:text-base leading-relaxed">
             Headquartered in Malegaon, Sparrow combines technical software engineering expertise with a deep understanding of regional business needs. We partner with commercial enterprises, industrial manufacturers, textile units, and service businesses in Malegaon and nearby hubs including Nashik, Dhule, Manmad, Nandgaon, and Yeola to digitize operations and remove manual bottlenecks.
           </p>
 
           <div className="flex flex-wrap items-center gap-2 pt-2">
             {nearbyCities.map((city, idx) => (
-              <span key={idx} className="px-3 py-1 rounded-lg bg-blue-900/60 border border-blue-400/20 text-xs font-mono text-sky-200">
+              <span key={idx} className="px-3 py-1 rounded-lg bg-white border border-[#b8862b]/25 text-xs font-mono text-[#9a6b17]">
                 {city}
               </span>
             ))}
@@ -273,13 +273,13 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
       {/* 3. Core Software Capabilities Grid */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ SOFTWARE ENGINEERING CAPABILITIES ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            SOFTWARE ENGINEERING CAPABILITIES
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Custom Software &amp; Internal Tools
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             Bespoke systems built to automate operational friction, centralize data, and drive business scalability.
           </p>
         </div>
@@ -288,13 +288,13 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
           {softwareCapabilities.map((item, i) => {
             const Icon = item.icon;
             return (
-              <div key={i} className="p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-4 hover:border-sky-400/50 transition-all flex flex-col justify-between">
+              <div key={i} className="p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-4 hover:border-[#b8862b]/25 transition-all flex flex-col justify-between">
                 <div className="space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-blue-900/80 border border-blue-400/30 flex items-center justify-center text-sky-400">
+                  <div className="w-12 h-12 rounded-2xl bg-white border border-[#b8862b]/25 flex items-center justify-center text-[#9a6b17]">
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-bold text-white">{item.title}</h3>
-                  <p className="text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">{item.desc}</p>
+                  <h3 className="text-xl font-bold text-[#1a110a]">{item.title}</h3>
+                  <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed font-normal">{item.desc}</p>
                 </div>
               </div>
             );
@@ -305,26 +305,26 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
       {/* 4. Development Workflow Process */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ ENGINEERING PIPELINE ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            ENGINEERING PIPELINE
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             How We Build Custom Software
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             A disciplined, 5-stage software engineering process tailored around your operational requirements.
           </p>
         </div>
 
         <div className="space-y-4">
           {workflowSteps.map((step, idx) => (
-            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-blue-950/60 border border-blue-400/20 flex flex-col sm:flex-row items-start sm:items-center gap-6">
-              <div className="text-2xl font-mono font-extrabold text-sky-400 shrink-0">
+            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-white border border-[#b8862b]/25 flex flex-col sm:flex-row items-start sm:items-center gap-6">
+              <div className="text-2xl font-mono font-extrabold text-[#9a6b17] shrink-0">
                 {step.num}
               </div>
               <div className="space-y-1 flex-1">
-                <h3 className="text-lg font-bold text-white">{step.title}</h3>
-                <p className="text-xs sm:text-sm text-blue-100 leading-relaxed">{step.desc}</p>
+                <h3 className="text-lg font-bold text-[#1a110a]">{step.title}</h3>
+                <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed">{step.desc}</p>
               </div>
             </div>
           ))}
@@ -334,25 +334,25 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
       {/* 5. Why Custom Software Over Off-The-Shelf */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ THE CUSTOM SOFTWARE ADVANTAGE ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            THE CUSTOM SOFTWARE ADVANTAGE
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Why Custom Software Beats Generic Off-The-Shelf Tools
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             Eliminate generic SaaS limitations and build software tailored specifically to your company.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {whyCustomSoftware.map((w, i) => (
-            <div key={i} className="p-6 sm:p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-3">
-              <h3 className="text-lg font-bold text-white flex items-center gap-2">
-                <CheckCircle2 className="w-5 h-5 text-sky-400 shrink-0" />
+            <div key={i} className="p-6 sm:p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-3">
+              <h3 className="text-lg font-bold text-[#1a110a] flex items-center gap-2">
+                <CheckCircle2 className="w-5 h-5 text-[#9a6b17] shrink-0" />
                 <span>{w.title}</span>
               </h3>
-              <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-7">{w.desc}</p>
+              <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-7">{w.desc}</p>
             </div>
           ))}
         </div>
@@ -361,23 +361,23 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
       {/* 6. FAQ Section */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider">
-            <HelpCircle className="w-3.5 h-3.5 text-sky-400" />
-            <span>[ FREQUENTLY ASKED QUESTIONS ]</span>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+            <HelpCircle className="w-3.5 h-3.5 text-[#9a6b17]" />
+            <span>FREQUENTLY ASKED QUESTIONS</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Software Engineering FAQs
           </h2>
         </div>
 
         <div className="space-y-4 max-w-4xl mx-auto">
           {faqs.map((faq, idx) => (
-            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-blue-950/60 border border-blue-400/20 space-y-3">
-              <h3 className="text-base sm:text-lg font-bold text-white flex items-start gap-3">
-                <span className="text-sky-400 font-mono text-sm shrink-0 mt-0.5">Q{idx + 1}.</span>
+            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-white border border-[#b8862b]/25 space-y-3">
+              <h3 className="text-base sm:text-lg font-bold text-[#1a110a] flex items-start gap-3">
+                <span className="text-[#9a6b17] font-mono text-sm shrink-0 mt-0.5">Q{idx + 1}.</span>
                 <span>{faq.q}</span>
               </h3>
-              <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-8">{faq.a}</p>
+              <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-8">{faq.a}</p>
             </div>
           ))}
         </div>
@@ -385,17 +385,17 @@ export default function SoftwareCompanyMalegaon({ onOpenContact, onNavigate }) {
 
       {/* 7. Final Call to Action */}
       <section className="mt-20 site-container">
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#092B80] via-[#1866EC] to-[#0A2540] border border-blue-400/30 text-white text-center space-y-6 shadow-2xl">
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+        <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#b8862b]/25 text-[#1a110a] text-center space-y-6 shadow-2xl">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Ready to Architect Your Custom Software System?
           </h2>
-          <p className="text-sm sm:text-base text-blue-100 max-w-xl mx-auto font-normal leading-relaxed">
+          <p className="text-sm sm:text-base text-[#4a3c2d] max-w-xl mx-auto font-normal leading-relaxed">
             Contact Sparrow IT &amp; Digital Solutions today to schedule a technical roadmap and software architecture consultation.
           </p>
 
-          <div className="p-4 rounded-2xl bg-blue-950/80 border border-blue-400/30 max-w-md mx-auto text-xs font-mono space-y-1">
-            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-sky-300 font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-sky-300 font-bold hover:underline">8806413189</a></div>
-            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-sky-300 font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
+          <div className="p-4 rounded-2xl bg-white border border-[#b8862b]/25 max-w-md mx-auto text-xs font-mono space-y-1">
+            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-[#9a6b17] font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-[#9a6b17] font-bold hover:underline">8806413189</a></div>
+            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-[#9a6b17] font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
           </div>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4">

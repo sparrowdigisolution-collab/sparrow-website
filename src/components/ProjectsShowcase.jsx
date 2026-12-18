@@ -41,21 +41,21 @@ export default function ProjectsShowcase({ onOpenContact }) {
   ];
 
   return (
-    <section id="projects" className="py-20 sm:py-28 bg-gradient-to-b from-[#0A2E85] via-[#0B2347] to-[#0A2750] text-white relative overflow-hidden">
+    <section id="projects" className="py-20 sm:py-28 bg-[#fbf7ef] text-[#1a110a] relative overflow-hidden">
       <div className="site-container relative z-10 space-y-12">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/80 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider shadow-sm">
-            <Sparkles className="w-3.5 h-3.5 text-sky-400" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider shadow-sm">
+            <Sparkles className="w-3.5 h-3.5 text-[#9a6b17]" />
             <span>FEATURED PROJECTS &amp; PRODUCTS</span>
           </div>
 
-          <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
+          <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-[#1a110a] leading-tight">
             Engineered for impact. <br />
-            Built for <span className="text-[#38BDF8]">scale.</span>
+            Built for <span className="text-[#c9973a]">scale.</span>
           </h2>
 
-          <p className="text-blue-100 text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a3c2d] text-sm sm:text-base leading-relaxed">
             Explore live digital applications and enterprise systems created by Sparrow IT and digital solutions.
           </p>
         </div>
@@ -69,11 +69,11 @@ export default function ProjectsShowcase({ onOpenContact }) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: index * 0.1 }}
-              className="rounded-2xl bg-blue-950/70 border border-blue-400/25 p-5 shadow-xl hover:border-blue-400/60 transition-all flex flex-col justify-between group space-y-4 text-left"
+              className="rounded-2xl bg-white border border-[#b8862b]/25 p-5 shadow-xl hover:border-[#b8862b]/25 transition-all flex flex-col justify-between group space-y-4 text-left"
             >
               <div className="space-y-3">
                 {/* Poster / Preview Container */}
-                <div className="relative rounded-xl overflow-hidden aspect-video bg-blue-900/60 border border-blue-400/20 shadow-md">
+                <div className="relative rounded-xl overflow-hidden aspect-video bg-white border border-[#b8862b]/25 shadow-md">
                   {project.image ? (
                     <img
                       src={project.image}
@@ -82,38 +82,38 @@ export default function ProjectsShowcase({ onOpenContact }) {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     />
                   ) : (
-                    <div className="w-full h-full flex flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-blue-950 via-slate-900 to-blue-900 text-sky-300 space-y-2">
-                      <Lock className="w-8 h-8 text-sky-400" />
+                    <div className="w-full h-full flex flex-col items-center justify-center p-4 text-center bg-gradient-to-br from-blue-950 via-slate-900 to-blue-900 text-[#9a6b17] space-y-2">
+                      <Lock className="w-8 h-8 text-[#9a6b17]" />
                       <span className="text-xs font-mono font-bold uppercase tracking-wider">Confidential Project</span>
                     </div>
                   )}
 
-                  <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-white/20 text-[9px] font-mono font-bold text-sky-200 uppercase tracking-widest">
+                  <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-white backdrop-blur-md border border-[#b8862b]/25 text-[9px] font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
                     {project.category}
                   </div>
                 </div>
 
                 {/* Details */}
                 <div className="space-y-1.5 pt-1">
-                  <div className="text-[10px] font-mono font-bold text-sky-300 uppercase tracking-widest">
+                  <div className="text-[10px] font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
                     {project.subtitle}
                   </div>
-                  <h3 className="text-xl font-bold text-white group-hover:text-sky-300 transition-colors">
+                  <h3 className="text-xl font-bold text-[#1a110a] group-hover:text-[#9a6b17] transition-colors">
                     {project.title}
                   </h3>
-                  <p className="text-xs text-blue-100/90 leading-relaxed font-normal">
+                  <p className="text-xs text-[#4a3c2d] leading-relaxed font-normal">
                     {project.desc}
                   </p>
                 </div>
               </div>
 
-              <div className="space-y-4 pt-2 border-t border-blue-800/60">
+              <div className="space-y-4 pt-2 border-t border-[#b8862b]/25">
                 {/* Tech Tags */}
                 <div className="flex flex-wrap gap-1.5">
                   {project.tags.map((tag, i) => (
                     <span
                       key={i}
-                      className="px-2 py-0.5 rounded-md bg-blue-900/60 border border-blue-400/20 text-[9px] font-mono font-medium text-blue-200"
+                      className="px-2 py-0.5 rounded-md bg-white border border-[#b8862b]/25 text-[9px] font-mono font-medium text-[#655644]"
                     >
                       {tag}
                     </span>
@@ -127,7 +127,7 @@ export default function ProjectsShowcase({ onOpenContact }) {
                       href={project.demoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 py-2 px-3 rounded-lg bg-[#1866EC] hover:bg-[#0D52D4] text-white font-semibold text-xs tracking-wider uppercase transition-all shadow-md flex items-center justify-center gap-1.5 cursor-pointer"
+                      className="flex-1 py-2 px-3 rounded-lg bg-[#c9973a] hover:bg-[#c9973a] text-[#1a110a] font-semibold text-xs tracking-wider uppercase transition-all shadow-md flex items-center justify-center gap-1.5 cursor-pointer"
                     >
                       <span>Live Demo</span>
                       <ExternalLink className="w-3.5 h-3.5" />
@@ -135,10 +135,10 @@ export default function ProjectsShowcase({ onOpenContact }) {
                   ) : (
                     <button
                       onClick={() => onOpenContact(project.title)}
-                      className="flex-1 py-2 px-3 rounded-lg bg-blue-900/80 hover:bg-blue-800 border border-blue-400/30 text-white font-semibold text-xs tracking-wider uppercase transition-all shadow-xs flex items-center justify-center gap-1.5 cursor-pointer"
+                      className="flex-1 py-2 px-3 rounded-lg bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] font-semibold text-xs tracking-wider uppercase transition-all shadow-xs flex items-center justify-center gap-1.5 cursor-pointer"
                     >
                       <span>Inquire Info</span>
-                      <Code2 className="w-3.5 h-3.5 text-sky-300" />
+                      <Code2 className="w-3.5 h-3.5 text-[#9a6b17]" />
                     </button>
                   )}
                 </div>

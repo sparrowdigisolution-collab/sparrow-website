@@ -23,7 +23,7 @@ export default function UseCaseSection({ onOpenContact }) {
   ];
 
   return (
-    <section className="py-24 bg-gradient-to-b from-[#60A5FA] via-[#BFDBFE] via-[#EFF6FF] to-white text-slate-900">
+    <section className="py-24 bg-[#f6efe2] text-slate-900">
       <div className="site-container space-y-16">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4">
@@ -33,7 +33,7 @@ export default function UseCaseSection({ onOpenContact }) {
 
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
             Built for businesses that <br />
-            <span className="text-[#1866EC]">demand real growth.</span>
+            <span className="text-[#c9973a]">demand real growth.</span>
           </h2>
 
           <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
@@ -52,7 +52,7 @@ export default function UseCaseSection({ onOpenContact }) {
               transition={{ duration: 0.5, delay: idx * 0.1 }}
               className="p-8 rounded-3xl bg-white border border-blue-100 shadow-xl space-y-4 text-left hover:border-blue-300 hover:shadow-2xl transition-all group"
             >
-              <h3 className="text-2xl font-bold text-slate-900 group-hover:text-[#1866EC] transition-colors">
+              <h3 className="text-2xl font-bold text-slate-900 group-hover:text-[#c9973a] transition-colors">
                 {item.title}
               </h3>
               <p className="text-slate-600 text-sm leading-relaxed">
@@ -61,7 +61,7 @@ export default function UseCaseSection({ onOpenContact }) {
               <div className="pt-2">
                 <button
                   onClick={() => onOpenContact(item.title)}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#1866EC] hover:text-blue-800 transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#c9973a] hover:text-blue-800 transition-colors cursor-pointer"
                 >
                   <span>Explore Solution</span>
                   <ArrowUpRight className="w-4 h-4" />

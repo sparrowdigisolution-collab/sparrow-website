@@ -207,20 +207,20 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
   ];
 
   return (
-    <div className="pt-28 pb-20 bg-[#0A2540] text-slate-100 min-h-screen font-sans">
+    <div className="pt-28 pb-20 bg-[#f6efe2] text-slate-800 min-h-screen font-sans">
       
       {/* 1. Hero Section */}
       <section className="site-container text-center space-y-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider">
-          <MapPin className="w-3.5 h-3.5 text-sky-400" />
-          <span>[ NASHIK REGIONAL SERVICE COVERAGE ]</span>
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+          <MapPin className="w-3.5 h-3.5 text-[#9a6b17]" />
+          <span>NASHIK REGIONAL SERVICE COVERAGE</span>
         </div>
 
-        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight max-w-4xl mx-auto">
-          Software &amp; Digital Solutions for Businesses in <span className="text-[#38BDF8]">Nashik</span>
+        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#1a110a] tracking-tight leading-tight max-w-4xl mx-auto">
+          Software &amp; Digital Solutions for Businesses in <span className="text-[#c9973a]">Nashik</span>
         </h1>
 
-        <p className="text-base sm:text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed font-normal">
+        <p className="text-base sm:text-xl text-[#4a3c2d] max-w-3xl mx-auto leading-relaxed font-normal">
           Headquartered in nearby Malegaon, Sparrow IT &amp; Digital Solutions delivers custom software, high-speed web applications, mobile platforms, and digital growth campaigns for enterprise clients across Nashik.
         </p>
 
@@ -228,7 +228,7 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
           <LetsTalkButton onClick={() => onOpenContact('Nashik Business Consultation')} label="Discuss Nashik Project" size="md" />
           <button
             onClick={() => onNavigate('/locations/malegaon/')}
-            className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-xs uppercase tracking-wider transition-all cursor-pointer"
+            className="px-6 py-3 rounded-xl bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] font-semibold text-xs uppercase tracking-wider transition-all cursor-pointer"
           >
             Malegaon HQ Page &rarr;
           </button>
@@ -237,28 +237,28 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
 
       {/* 2. Service Area Acknowledgement & Regional Synergy */}
       <section className="mt-20 site-container">
-        <div className="p-8 sm:p-12 rounded-3xl bg-blue-950/70 border border-blue-400/30 text-left space-y-6">
-          <div className="flex items-center gap-2 text-xs font-mono text-sky-300 font-bold uppercase tracking-widest">
-            <Navigation className="w-4 h-4 text-sky-400" />
+        <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#b8862b]/25 text-left space-y-6">
+          <div className="flex items-center gap-2 text-xs font-mono text-[#9a6b17] font-bold uppercase tracking-widest">
+            <Navigation className="w-4 h-4 text-[#9a6b17]" />
             <span>NASHIK DISTRICT SERVICE AREA</span>
           </div>
 
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1a110a]">
             Engineering Technology for Nashik’s Industrial &amp; Commercial Hubs
           </h2>
 
-          <p className="text-blue-100 text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a3c2d] text-sm sm:text-base leading-relaxed">
             As a key economic engine of Northern Maharashtra, Nashik is home to thriving manufacturing zones like Satpur, Ambad, and Sinnar, alongside major agricultural exporters and commercial enterprises. 
           </p>
 
-          <p className="text-blue-100 text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a3c2d] text-sm sm:text-base leading-relaxed">
             While our physical engineering headquarters is based in nearby Malegaon, we actively serve businesses in Nashik. We combine close regional proximity with modern digital tools—providing Nashik companies with on-site roadmap consultations, rapid engineering sprints, and direct technical support without the heavy price premiums of metro agencies.
           </p>
 
-          <div className="pt-2 flex flex-wrap items-center gap-3 text-xs font-mono text-sky-200">
-            <span className="px-3 py-1 rounded-lg bg-blue-900/60 border border-blue-400/20">Satpur &amp; Ambad Industrial</span>
-            <span className="px-3 py-1 rounded-lg bg-blue-900/60 border border-blue-400/20">Sinnar Hub</span>
-            <span className="px-3 py-1 rounded-lg bg-blue-900/60 border border-blue-400/20">Nashik City</span>
+          <div className="pt-2 flex flex-wrap items-center gap-3 text-xs font-mono text-[#9a6b17]">
+            <span className="px-3 py-1 rounded-lg bg-white border border-[#b8862b]/25">Satpur &amp; Ambad Industrial</span>
+            <span className="px-3 py-1 rounded-lg bg-white border border-[#b8862b]/25">Sinnar Hub</span>
+            <span className="px-3 py-1 rounded-lg bg-white border border-[#b8862b]/25">Nashik City</span>
           </div>
         </div>
       </section>
@@ -266,13 +266,13 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
       {/* 3. Services Provided for Nashik Companies */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ SERVICES FOR NASHIK ENTERPRISES ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            SERVICES FOR NASHIK ENTERPRISES
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Technology Solutions We Deliver in Nashik
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             Custom-built software systems and digital platforms engineered for scalability.
           </p>
         </div>
@@ -281,17 +281,17 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
           {nashikServices.map((item, i) => {
             const Icon = item.icon;
             return (
-              <div key={i} className="p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-4 hover:border-sky-400/50 transition-all flex flex-col justify-between">
+              <div key={i} className="p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-4 hover:border-[#b8862b]/25 transition-all flex flex-col justify-between">
                 <div className="space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-blue-900/80 border border-blue-400/30 flex items-center justify-center text-sky-400">
+                  <div className="w-12 h-12 rounded-2xl bg-white border border-[#b8862b]/25 flex items-center justify-center text-[#9a6b17]">
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-bold text-white">{item.title}</h3>
-                  <p className="text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">{item.desc}</p>
+                  <h3 className="text-xl font-bold text-[#1a110a]">{item.title}</h3>
+                  <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed font-normal">{item.desc}</p>
                 </div>
                 <button
                   onClick={() => onNavigate(item.link)}
-                  className="pt-2 flex items-center gap-2 text-xs font-mono text-sky-300 font-bold hover:text-white transition-colors cursor-pointer"
+                  className="pt-2 flex items-center gap-2 text-xs font-mono text-[#9a6b17] font-bold hover:text-[#1a110a] transition-colors cursor-pointer"
                 >
                   <span>View Technical Details</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -305,26 +305,26 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
       {/* 4. Industries & Sectors in Nashik */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ NASHIK INDUSTRY ALIGNMENT ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            NASHIK INDUSTRY ALIGNMENT
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Sectors We Serve Across Nashik
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             Tailored software architecture for manufacturing, agricultural export, healthcare, and commercial B2B.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {nashikSectors.map((w, i) => (
-            <div key={i} className="p-6 sm:p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-3 flex flex-col justify-between">
+            <div key={i} className="p-6 sm:p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-3 flex flex-col justify-between">
               <div className="space-y-2">
-                <h3 className="text-lg font-bold text-white flex items-center gap-2">
-                  <CheckCircle2 className="w-5 h-5 text-sky-400 shrink-0" />
+                <h3 className="text-lg font-bold text-[#1a110a] flex items-center gap-2">
+                  <CheckCircle2 className="w-5 h-5 text-[#9a6b17] shrink-0" />
                   <span>{w.sector}</span>
                 </h3>
-                <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-7">{w.desc}</p>
+                <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-7">{w.desc}</p>
               </div>
             </div>
           ))}
@@ -334,25 +334,25 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
       {/* 5. How We Collaborate with Nashik Clients */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ HYBRID COLLABORATION MODEL ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            HYBRID COLLABORATION MODEL
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             How We Work With Nashik Clients
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             Combining agile remote software engineering with face-to-face regional availability.
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {collaborationModel.map((f, i) => (
-            <div key={i} className="p-6 sm:p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-3">
-              <h3 className="text-lg font-bold text-white flex items-center gap-2">
-                <CheckCircle2 className="w-5 h-5 text-sky-400 shrink-0" />
+            <div key={i} className="p-6 sm:p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-3">
+              <h3 className="text-lg font-bold text-[#1a110a] flex items-center gap-2">
+                <CheckCircle2 className="w-5 h-5 text-[#9a6b17] shrink-0" />
                 <span>{f.title}</span>
               </h3>
-              <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-7">{f.desc}</p>
+              <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-7">{f.desc}</p>
             </div>
           ))}
         </div>
@@ -361,23 +361,23 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
       {/* 6. FAQ Section */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider">
-            <HelpCircle className="w-3.5 h-3.5 text-sky-400" />
-            <span>[ NASHIK SERVICE AREA FAQS ]</span>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+            <HelpCircle className="w-3.5 h-3.5 text-[#9a6b17]" />
+            <span>NASHIK SERVICE AREA FAQS</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Frequently Asked Questions
           </h2>
         </div>
 
         <div className="space-y-4 max-w-4xl mx-auto">
           {faqs.map((faq, idx) => (
-            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-blue-950/60 border border-blue-400/20 space-y-3">
-              <h3 className="text-base sm:text-lg font-bold text-white flex items-start gap-3">
-                <span className="text-sky-400 font-mono text-sm shrink-0 mt-0.5">Q{idx + 1}.</span>
+            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-white border border-[#b8862b]/25 space-y-3">
+              <h3 className="text-base sm:text-lg font-bold text-[#1a110a] flex items-start gap-3">
+                <span className="text-[#9a6b17] font-mono text-sm shrink-0 mt-0.5">Q{idx + 1}.</span>
                 <span>{faq.q}</span>
               </h3>
-              <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-8">{faq.a}</p>
+              <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-8">{faq.a}</p>
             </div>
           ))}
         </div>
@@ -385,17 +385,17 @@ export default function NashikLocationPage({ onOpenContact, onNavigate }) {
 
       {/* 7. Final Call to Action */}
       <section className="mt-20 site-container">
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#092B80] via-[#1866EC] to-[#0A2540] border border-blue-400/30 text-white text-center space-y-6 shadow-2xl">
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+        <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#b8862b]/25 text-[#1a110a] text-center space-y-6 shadow-2xl">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Ready to Build Software for Your Nashik Business?
           </h2>
-          <p className="text-sm sm:text-base text-blue-100 max-w-xl mx-auto font-normal leading-relaxed">
+          <p className="text-sm sm:text-base text-[#4a3c2d] max-w-xl mx-auto font-normal leading-relaxed">
             Contact Sparrow IT &amp; Digital Solutions to schedule a project brief and technical consultation for your Nashik enterprise.
           </p>
 
-          <div className="p-4 rounded-2xl bg-blue-950/80 border border-blue-400/30 max-w-md mx-auto text-xs font-mono space-y-1">
-            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-sky-300 font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-sky-300 font-bold hover:underline">8806413189</a></div>
-            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-sky-300 font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
+          <div className="p-4 rounded-2xl bg-white border border-[#b8862b]/25 max-w-md mx-auto text-xs font-mono space-y-1">
+            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-[#9a6b17] font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-[#9a6b17] font-bold hover:underline">8806413189</a></div>
+            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-[#9a6b17] font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
           </div>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4">

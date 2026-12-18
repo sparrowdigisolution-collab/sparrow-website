@@ -1,10 +1,13 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
+import HCaptcha from '@hcaptcha/react-hcaptcha';
 import { motion, AnimatePresence } from 'framer-motion';
-import { CheckCircle2, Loader2, ArrowLeft, RefreshCw } from 'lucide-react';
-import confetti from 'canvas-confetti';
-import SparrowLogo from './SparrowLogo';
+import { CheckCircle2, Loader2 } from 'lucide-react';
 
-export default function ContactPage({ isOpen, onClose, initialService = '' }) {
+// Web3Forms' free hCaptcha site key: Web3Forms verifies the token server-side.
+const HCAPTCHA_SITE_KEY = '50b2fe65-b00b-4b9e-ad62-3ba471098be2';
+import confetti from 'canvas-confetti';
+
+export default function ContactPage({ isOpen, onClose, initialService = '', footer = null }) {
   const [formData, setFormData] = useState({
     fullName: '',
     companyName: '',
@@ -16,6 +19,8 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
 
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle');
+  const [captchaToken, setCaptchaToken] = useState('');
+  const captchaRef = useRef(null);
 
   useEffect(() => {
     if (initialService) {
@@ -69,8 +74,8 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
       newErrors.phoneNumber = 'Phone number is required';
     }
 
-    if (!formData.captchaVerified) {
-      newErrors.captchaVerified = 'Please verify that you are not a robot';
+    if (!captchaToken) {
+      newErrors.captchaVerified = 'Please complete the "I am human" check';
     }
 
     setErrors(newErrors);
@@ -113,7 +118,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
 
     try {
       // Send formatted payload via Web3Forms API
-      await fetch('https://api.web3forms.com/submit', {
+      const res = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -127,10 +132,21 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
           name: formData.fullName,
           email: formData.email,
           message: formattedMessage,
+          'h-captcha-response': captchaToken,
         }),
       });
+      const result = await res.json().catch(() => ({}));
+      if (!res.ok || result.success !== true) {
+        throw new Error(result.message || `Request failed (${res.status})`);
+      }
     } catch (err) {
-      console.log('Form submission logged:', err);
+      // Never show success for a lead that was not delivered.
+      console.error('Contact form delivery failed:', err);
+      setStatus('error');
+      // A token is single-use: require a fresh check before retrying.
+      captchaRef.current?.resetCaptcha();
+      setCaptchaToken('');
+      return;
     }
 
     setStatus('success');
@@ -139,7 +155,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
         particleCount: 100,
         spread: 70,
         origin: { y: 0.6 },
-        colors: ['#0066FF', '#0052CC', '#38BDF8', '#0A2540'],
+        colors: ['#c9973a', '#c9973a', '#c9973a', '#1a110a'],
       });
     } catch (err) {
       console.log('Confetti trigger');
@@ -157,6 +173,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
     });
     setStatus('idle');
     setErrors({});
+    setCaptchaToken('');
   };
 
   if (!isOpen) return null;
@@ -164,35 +181,23 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
   return (
     <AnimatePresence>
       <motion.div
-        className="fixed inset-0 z-[99999] bg-[#E6F0FF] text-slate-900 overflow-y-auto min-h-screen w-full flex flex-col justify-between"
+        className="fixed inset-0 z-40 pt-24 bg-[#f6efe2] text-slate-900 overflow-y-auto w-full"
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0, y: 15 }}
         transition={{ duration: 0.25, ease: 'easeInOut' }}
       >
-        {/* Top Header Bar */}
-        <header className="w-full bg-white/90 backdrop-blur-md border-b border-blue-200 px-4 sm:px-12 py-3.5 flex items-center justify-between sticky top-0 z-20 shadow-xs">
-          <SparrowLogo variant="light" />
 
-          <button
-            onClick={onClose}
-            className="inline-flex items-center gap-1.5 px-4 py-2 sm:px-5 sm:py-2 rounded-xl bg-[#1866EC] hover:bg-[#0D52D4] text-white font-semibold text-xs tracking-wider uppercase transition-all shadow-md cursor-pointer shrink-0"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            <span className="hidden sm:inline">Back to Home</span>
-            <span className="sm:hidden">Back</span>
-          </button>
-        </header>
 
         {/* Content Container */}
-        <main className="flex-1 max-w-5xl mx-auto w-full px-4 sm:px-6 py-6 sm:py-12">
+        <main className="max-w-5xl mx-auto w-full px-4 sm:px-6 pt-6 sm:pt-10 pb-16 sm:pb-20">
           {status === 'success' ? (
             <motion.div
               className="bg-white p-6 sm:p-12 rounded-3xl shadow-xl border border-blue-100 text-center max-w-lg mx-auto space-y-6 my-6"
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
             >
-              <div className="w-16 h-16 rounded-full bg-blue-50 text-[#1866EC] border border-blue-200 mx-auto flex items-center justify-center">
+              <div className="w-16 h-16 rounded-full bg-blue-50 text-[#c9973a] border border-blue-200 mx-auto flex items-center justify-center">
                 <CheckCircle2 className="w-10 h-10" />
               </div>
 
@@ -218,7 +223,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
                 </button>
                 <button
                   onClick={onClose}
-                  className="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-[#1866EC] hover:bg-[#0D52D4] text-white font-bold text-xs transition-all shadow-md cursor-pointer"
+                  className="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-[#c9973a] hover:bg-[#c9973a] text-[#1a110a] font-bold text-xs transition-all shadow-md cursor-pointer"
                 >
                   Return to Website
                 </button>
@@ -337,24 +342,19 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
                 {/* Please verify your request. * */}
                 <div>
                   <label className="block text-xs font-bold text-slate-800 mb-1.5">
-                    Please verify your request. <span className="text-blue-600">*</span>
+                    Please verify you are human <span className="text-blue-600">*</span>
                   </label>
-                  <div className="p-3.5 bg-slate-50 border border-slate-300 rounded-xl flex items-center justify-between shadow-inner">
-                    <label className="flex items-center gap-3 cursor-pointer select-none">
-                      <input
-                        type="checkbox"
-                        name="captchaVerified"
-                        checked={formData.captchaVerified}
-                        onChange={handleChange}
-                        className="w-5 h-5 rounded text-blue-600 focus:ring-blue-500 border-slate-300 cursor-pointer"
-                      />
-                      <span className="text-xs font-semibold text-slate-800">I'm not a robot</span>
-                    </label>
-                    <div className="flex flex-col items-center justify-center text-[9px] font-mono text-slate-400">
-                      <RefreshCw className="w-4 h-4 text-[#1866EC] mb-0.5" />
-                      <span>reCAPTCHA</span>
-                    </div>
-                  </div>
+                  <HCaptcha
+                    ref={captchaRef}
+                    sitekey={HCAPTCHA_SITE_KEY}
+                    reCaptchaCompat={false}
+                    onVerify={(token) => {
+                      setCaptchaToken(token);
+                      setErrors((prev) => ({ ...prev, captchaVerified: '' }));
+                    }}
+                    onExpire={() => setCaptchaToken('')}
+                    onError={() => setCaptchaToken('')}
+                  />
                   {errors.captchaVerified && (
                     <p className="text-red-500 text-xs mt-1 font-semibold">{errors.captchaVerified}</p>
                   )}
@@ -365,12 +365,23 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
                   Sparrow needs the contact information you provide to us to contact you about our products and services. To learn more, review our <a href="#" className="text-blue-600 underline font-semibold">Privacy Policy</a>.
                 </p>
 
+                {status === 'error' && (
+                  <div role="alert" className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800">
+                    <p className="font-semibold">Sorry, your message could not be sent.</p>
+                    <p className="mt-1 text-red-700">
+                      Please try again, or reach us directly on{' '}
+                      <a href="https://wa.me/918421477238" target="_blank" rel="noopener noreferrer" className="underline font-semibold">WhatsApp / call 8421477238</a>{' '}
+                      or <a href="mailto:sparrowdigisolution@gmail.com" className="underline font-semibold">sparrowdigisolution@gmail.com</a>.
+                    </p>
+                  </div>
+                )}
+
                 {/* Submit Button */}
                 <div className="pt-2">
                   <button
                     type="submit"
                     disabled={status === 'loading'}
-                    className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-[#1866EC] hover:bg-[#0D52D4] text-white font-bold text-sm tracking-wide shadow-md shadow-blue-500/20 transition-all disabled:opacity-70 cursor-pointer"
+                    className="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-[#c9973a] hover:bg-[#c9973a] text-[#1a110a] font-bold text-sm tracking-wide shadow-md shadow-blue-500/20 transition-all disabled:opacity-70 cursor-pointer"
                   >
                     {status === 'loading' ? (
                       <span className="flex items-center justify-center gap-2">
@@ -387,9 +398,8 @@ export default function ContactPage({ isOpen, onClose, initialService = '' }) {
           )}
         </main>
 
-        <footer className="w-full border-t border-blue-200 py-4 px-4 text-center text-xs text-slate-500 bg-white/60">
-          &copy; 2026 Sparrow IT and digital solutions. All rights reserved.
-        </footer>
+        {/* Full site footer */}
+        {footer}
       </motion.div>
     </AnimatePresence>
   );

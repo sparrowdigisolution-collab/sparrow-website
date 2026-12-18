@@ -21,7 +21,7 @@ export default function ImpactSection({ onOpenContact }) {
   ];
 
   return (
-    <section className="py-20 bg-gradient-to-b from-[#0A2E80] via-[#1D4ED8] via-[#3B82F6] to-[#60A5FA] text-white">
+    <section className="py-20 bg-[#efe4cd] text-[#1a110a]">
       <div className="site-container">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {cards.map((card, i) => (
@@ -33,7 +33,7 @@ export default function ImpactSection({ onOpenContact }) {
               transition={{ duration: 0.5, delay: i * 0.1 }}
               className="p-8 rounded-3xl bg-white/95 text-slate-900 border border-blue-200 shadow-xl space-y-4 text-left backdrop-blur-md hover:shadow-2xl transition-all"
             >
-              <span className="px-3 py-1 rounded-full bg-blue-100 text-[#1866EC] font-mono text-[10px] font-bold uppercase tracking-wider">
+              <span className="px-3 py-1 rounded-full bg-blue-100 text-[#c9973a] font-mono text-[10px] font-bold uppercase tracking-wider">
                 {card.badge}
               </span>
               <h3 className="text-xl font-extrabold text-slate-900 leading-snug">

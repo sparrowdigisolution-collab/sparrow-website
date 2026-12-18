@@ -91,7 +91,7 @@ export default function ContactModal({ isOpen, onClose, initialService = '' }) {
           particleCount: 100,
           spread: 70,
           origin: { y: 0.6 },
-          colors: ['#0066FF', '#0052CC', '#38BDF8', '#0A2540'],
+          colors: ['#c9973a', '#c9973a', '#c9973a', '#1a110a'],
         });
       } catch (err) {
         console.log('Confetti submitted');
@@ -128,7 +128,7 @@ export default function ContactModal({ isOpen, onClose, initialService = '' }) {
 
           {/* Modal Card (Matching Haptiq Contact Form Screenshot EXACTLY) */}
           <motion.div
-            className="relative w-full max-w-5xl bg-[#E6F0FF] rounded-3xl shadow-2xl overflow-hidden my-auto z-10 text-slate-900 border border-blue-200"
+            className="relative w-full max-w-5xl bg-[#f6efe2] rounded-3xl shadow-2xl overflow-hidden my-auto z-10 text-slate-900 border border-blue-200"
             initial={{ opacity: 0, scale: 0.96, y: 15 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 15 }}

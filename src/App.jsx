@@ -45,7 +45,14 @@ export default function App() {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
+  // Shareable /contact link opens the contact page directly
+  useEffect(() => {
+    if (currentPath.replace(/\/$/, '') === '/contact') setIsContactOpen(true);
+  }, [currentPath]);
+
   const navigateTo = (path) => {
+    setIsContactOpen(false);
+    setSelectedProduct(null);
     window.history.pushState({}, '', path);
     setCurrentPath(path);
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -150,25 +157,27 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#0A2540] text-slate-900 font-sans selection:bg-blue-500/30 selection:text-blue-900 overflow-x-hidden relative cursor-auto">
+    <div className="min-h-screen bg-[#f6efe2] text-slate-900 font-sans selection:bg-blue-500/30 selection:text-blue-900 overflow-x-hidden relative cursor-auto">
       {/* Sticky Fixed Navigation */}
       <Navbar
         onOpenContact={(svc) => handleOpenContact(svc)}
         onSelectProduct={(prodId) => handleSelectProduct(prodId)}
         onNavigate={navigateTo}
+        onCloseOverlays={() => { setIsContactOpen(false); setSelectedProduct(null); }}
       />
 
       {/* Main Render Switch */}
       {renderRoute()}
 
       {/* Deep Navy Haptiq Footer */}
-      <Footer onOpenContact={(svc) => handleOpenContact(svc)} onNavigate={navigateTo} />
+      <Footer onOpenContact={(svc) => handleOpenContact(svc)} onNavigate={navigateTo} onCloseOverlays={() => { setIsContactOpen(false); setSelectedProduct(null); }} />
 
       {/* Full-Page Contact Experience */}
       <ContactPage
         isOpen={isContactOpen}
         onClose={handleCloseContact}
         initialService={selectedService}
+        footer={<Footer onOpenContact={(svc) => handleOpenContact(svc)} onNavigate={navigateTo} onCloseOverlays={() => { setIsContactOpen(false); setSelectedProduct(null); }} />}
       />
 
       {/* Full Product Detail Experience View */}

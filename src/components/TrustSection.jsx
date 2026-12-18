@@ -14,9 +14,9 @@ export default function TrustSection() {
   ];
 
   return (
-    <section className="py-8 bg-gradient-to-b from-[#0A2E85] via-[#08236B] to-[#06183D] text-white overflow-hidden relative">
+    <section className="py-8 bg-[#efe4cd] text-[#1a110a] overflow-hidden relative">
       <div className="site-container text-center mb-4">
-        <p className="text-xs font-mono tracking-widest text-sky-300 uppercase font-semibold">
+        <p className="text-xs font-mono tracking-widest text-[#9a6b17] uppercase font-semibold">
           CORE CAPABILITIES &amp; TECHNOLOGY SERVICES
         </p>
       </div>
@@ -29,9 +29,9 @@ export default function TrustSection() {
             return (
               <div
                 key={index}
-                className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-blue-900/40 border border-blue-400/20 text-xs font-semibold text-blue-100 backdrop-blur-sm"
+                className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-white border border-[#b8862b]/25 text-xs font-semibold text-[#4a3c2d] backdrop-blur-sm"
               >
-                <Icon className="w-3.5 h-3.5 text-sky-400 shrink-0" />
+                <Icon className="w-3.5 h-3.5 text-[#9a6b17] shrink-0" />
                 <span>{cap.name}</span>
               </div>
             );

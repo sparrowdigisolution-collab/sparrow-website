@@ -1,16 +1,70 @@
 @import "tailwindcss";
 
+/* Sparrow brand palette: espresso ink, antique gold, warm cream.
+   Overrides Tailwind's blue / sky / slate scales so every existing utility
+   resolves to the brand instead of the old blue theme. */
+@theme {
+  --color-blue-50:  #faf5ec;
+  --color-blue-100: #f3e9d8;
+  --color-blue-200: #e6d6b6;
+  --color-blue-300: #dcbb75;
+  --color-blue-400: #cf9f45;
+  --color-blue-500: #b8862b;
+  --color-blue-600: #a1721f;
+  --color-blue-700: #835a18;
+  --color-blue-800: #2d1f13;
+  --color-blue-900: #1a110a;
+  --color-blue-950: #170f08;
+
+  --color-sky-100: #f6ead0;
+  --color-sky-200: #efdba8;
+  --color-sky-300: #e6c479;
+  --color-sky-400: #d8a845;
+  --color-sky-500: #c28a2b;
+  --color-sky-50:  #faf5ec;
+  --color-sky-600: #a1721f;
+  --color-sky-700: #835a18;
+  --color-sky-800: #2d1f13;
+  --color-sky-900: #1a110a;
+
+  --color-cyan-50:  #faf5ec;
+  --color-cyan-100: #f3e9d8;
+  --color-cyan-200: #e6d6b6;
+  --color-cyan-500: #b8862b;
+  --color-cyan-600: #a1721f;
+  --color-cyan-700: #835a18;
+
+  --color-slate-50:  #faf6ee;
+  --color-slate-100: #f3ebdd;
+  --color-slate-200: #e7dccb;
+  --color-slate-300: #cfc2ab;
+  --color-slate-400: #a89883;
+  --color-slate-500: #86755f;
+  --color-slate-600: #655644;
+  --color-slate-700: #4a3c2d;
+  --color-slate-800: #2d1f13;
+  --color-slate-900: #1e140c;
+  --color-slate-950: #140d07;
+
+  --font-mono: 'Plus Jakarta Sans', system-ui, sans-serif;
+  
+  --color-gold: #b8862b;
+  --color-espresso: #1a110a;
+  --color-cream: #f6efe2;
+}
+
 @layer base {
   :root {
     --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
-    --font-display: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
-    --font-mono: 'JetBrains Mono', monospace;
+    --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+    --font-mono: 'Plus Jakarta Sans', system-ui, sans-serif;
   }
 
   html {
+    font-size: 106.25%;
     font-family: var(--font-sans);
-    background-color: #0A2540;
-    color: #0A2540;
+    background-color: #f6efe2;
+    color: #1a110a;
     scroll-behavior: smooth;
     cursor: auto !important;
   }
@@ -33,57 +87,57 @@
   }
 
   ::-webkit-scrollbar-track {
-    background: #0A2540;
+    background: #f6efe2;
   }
 
   ::-webkit-scrollbar-thumb {
-    background: #0066FF;
+    background: #c9973a;
     border-radius: 4px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: #0052CC;
+    background: #c9973a;
   }
 }
 
 /* Haptiq Blue Visual Styles */
 .bg-haptiq-hero {
-  background: linear-gradient(180deg, #09203F 0%, #0052CC 45%, #0066FF 75%, #E6F0FF 100%);
+  background: linear-gradient(180deg, #1a110a 0%, #2d1f13 100%);
 }
 
 .bg-haptiq-blue-banner {
-  background: linear-gradient(135deg, #0052CC 0%, #0066FF 50%, #0040A8 100%);
+  background: linear-gradient(135deg, #e3b659 0%, #b8862b 100%);
 }
 
 .bg-haptiq-footer {
-  background-color: #051329;
+  background-color: #140d07;
 }
 
 .text-haptiq-navy {
-  color: #0A2540;
+  color: #1a110a;
 }
 
 .bg-haptiq-light-section {
-  background: linear-gradient(180deg, #E6F0FF 0%, #F4F8FF 50%, #FFFFFF 100%);
+  background: linear-gradient(180deg, #f6efe2 0%, #f6efe2 50%, #FFFFFF 100%);
 }
 
 .bg-haptiq-light-alt {
-  background-color: #F4F8FF;
+  background-color: #f6efe2;
 }
 
 .btn-haptiq-primary {
-  background-color: #0066FF;
-  color: #FFFFFF;
+  background-image: linear-gradient(135deg, #e3b659 0%, #b8862b 100%);
+  color: #1a110a;
   font-weight: 600;
   border-radius: 9999px;
   transition: all 0.2s ease;
-  box-shadow: 0 4px 14px rgba(0, 102, 255, 0.35);
+  box-shadow: 0 4px 14px rgba(184, 134, 43, 0.35);
 }
 
 .btn-haptiq-primary:hover {
-  background-color: #0052CC;
+  background-color: #c9973a;
   transform: translateY(-1px);
-  box-shadow: 0 6px 20px rgba(0, 102, 255, 0.45);
+  box-shadow: 0 6px 20px rgba(184, 134, 43, 0.45);
 }
 
 /* Ticker Marquee Animation */
@@ -125,3 +179,20 @@
   }
 }
 
+
+/* Elegant display serif for headings; Plus Jakarta Sans stays for body and UI.
+   Unlayered so it wins over Tailwind's weight/tracking utilities on headings. */
+h1, h2, h3 {
+  font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+h1 { line-height: 1.08; }
+h2 { line-height: 1.14; }
+h4, h5, h6 { font-family: var(--font-sans); }
+
+/* Raise the tiniest hard-coded label sizes for legibility */
+[class*="text-[9px]"] { font-size: 11px !important; }
+[class*="text-[10px]"] { font-size: 11.5px !important; }
+[class*="text-[11px]"] { font-size: 12.5px !important; }
+body { line-height: 1.6; }

@@ -176,27 +176,27 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
   return (
     <AnimatePresence>
       <motion.div
-        className="fixed inset-0 z-[99999] bg-[#0B3392] text-white overflow-y-auto min-h-screen w-full flex flex-col justify-between"
+        className="fixed inset-0 z-[99999] bg-[#f6efe2] text-[#1a110a] overflow-y-auto min-h-screen w-full flex flex-col justify-between"
         initial={{ opacity: 0, y: 15 }}
         animate={{ opacity: 1, y: 0 }}
         exit={{ opacity: 0, y: 15 }}
         transition={{ duration: 0.25 }}
       >
         {/* Top Header Bar */}
-        <header className="w-full bg-[#092B80]/90 backdrop-blur-md border-b border-blue-400/20 px-6 sm:px-12 py-4 flex items-center justify-between sticky top-0 z-50 shadow-md">
-          <SparrowLogo variant="dark" />
+        <header className="w-full bg-white backdrop-blur-md border-b border-[#b8862b]/25 px-6 sm:px-12 py-4 flex items-center justify-between sticky top-0 z-50 shadow-md">
+          <SparrowLogo variant="light" />
 
           <div className="flex items-center gap-4">
             <button
               onClick={() => onOpenContact(info.title)}
-              className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2 rounded-xl bg-[#1866EC] hover:bg-[#0D52D4] text-white font-semibold text-xs transition-all shadow-md cursor-pointer"
+              className="hidden sm:inline-flex items-center gap-1.5 px-5 py-2 rounded-xl bg-[#c9973a] hover:bg-[#c9973a] text-[#1a110a] font-semibold text-xs transition-all shadow-md cursor-pointer"
             >
               <span>Inquire This Project</span>
             </button>
 
             <button
               onClick={onClose}
-              className="inline-flex items-center gap-2 px-5 py-2 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-xs tracking-wider uppercase transition-all cursor-pointer"
+              className="inline-flex items-center gap-2 px-5 py-2 rounded-xl bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] font-semibold text-xs tracking-wider uppercase transition-all cursor-pointer"
             >
               <ArrowLeft className="w-4 h-4" />
               <span>Back to Home</span>
@@ -206,16 +206,16 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
 
         {/* Hero Banner */}
         <section className="py-16 sm:py-24 px-6 sm:px-12 text-center max-w-5xl mx-auto space-y-7">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-200 text-xs font-mono font-bold uppercase tracking-widest">
-            <Sparkles className="w-3.5 h-3.5 text-sky-300" />
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-widest">
+            <Sparkles className="w-3.5 h-3.5 text-[#9a6b17]" />
             <span>{info.badge}</span>
           </div>
 
-          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-[#1a110a] leading-tight">
             {info.headline}
           </h1>
 
-          <p className="text-lg sm:text-xl text-blue-100 max-w-3xl mx-auto font-normal leading-relaxed">
+          <p className="text-lg sm:text-xl text-[#4a3c2d] max-w-3xl mx-auto font-normal leading-relaxed">
             {info.subtitle}
           </p>
 
@@ -231,7 +231,7 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
                 href={info.demoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-8 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold text-sm tracking-wide transition-all shadow-md flex items-center gap-2 cursor-pointer"
+                className="px-8 py-3.5 rounded-xl bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] font-bold text-sm tracking-wide transition-all shadow-md flex items-center gap-2 cursor-pointer"
               >
                 <span>Launch Live Product</span>
                 <ExternalLink className="w-4 h-4" />
@@ -242,9 +242,9 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
           {/* Key Metrics */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8">
             {info.stats.map((stat, idx) => (
-              <div key={idx} className="p-4 rounded-2xl bg-blue-900/40 border border-blue-400/20 text-center">
-                <div className="text-xl sm:text-2xl font-extrabold text-white">{stat.val}</div>
-                <div className="text-[11px] font-mono text-sky-200 uppercase mt-0.5">{stat.label}</div>
+              <div key={idx} className="p-4 rounded-2xl bg-white border border-[#b8862b]/25 text-center">
+                <div className="text-xl sm:text-2xl font-extrabold text-[#1a110a]">{stat.val}</div>
+                <div className="text-[11px] font-mono text-[#9a6b17] uppercase mt-0.5">{stat.label}</div>
               </div>
             ))}
           </div>
@@ -257,7 +257,7 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
             {/* Meta Metadata Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 p-8 rounded-3xl bg-slate-50 border border-slate-200 text-left">
               <div className="space-y-1">
-                <div className="text-xs font-mono font-bold text-slate-400 uppercase">Industry</div>
+                <div className="text-xs font-mono font-bold text-slate-600 uppercase">Industry</div>
                 <div className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
                   <Briefcase className="w-4 h-4 text-blue-600" />
                   <span>{info.industry}</span>
@@ -265,7 +265,7 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
               </div>
 
               <div className="space-y-1">
-                <div className="text-xs font-mono font-bold text-slate-400 uppercase">Location</div>
+                <div className="text-xs font-mono font-bold text-slate-600 uppercase">Location</div>
                 <div className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
                   <MapPin className="w-4 h-4 text-blue-600" />
                   <span>{info.location}</span>
@@ -273,7 +273,7 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
               </div>
 
               <div className="space-y-1">
-                <div className="text-xs font-mono font-bold text-slate-400 uppercase">Services Delivered</div>
+                <div className="text-xs font-mono font-bold text-slate-600 uppercase">Services Delivered</div>
                 <div className="flex flex-wrap gap-1 pt-1">
                   {info.servicesProvided.map((s, idx) => (
                     <span key={idx} className="px-2.5 py-0.5 rounded-md bg-blue-100 text-blue-800 text-[11px] font-mono font-semibold">
@@ -286,20 +286,20 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
 
             {/* Challenge & Solution Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-10 text-left">
-              <div className="p-8 rounded-3xl bg-slate-900 text-white space-y-4">
-                <div className="w-10 h-10 rounded-xl bg-red-900/60 border border-red-400/30 flex items-center justify-center text-red-400">
+              <div className="p-8 rounded-3xl bg-white text-[#1a110a] space-y-4">
+                <div className="w-10 h-10 rounded-xl bg-[#f3e9d8] border border-[#b8862b]/30 flex items-center justify-center text-[#835a18]">
                   <AlertCircle className="w-5 h-5" />
                 </div>
-                <h3 className="text-2xl font-extrabold text-white">The Business Challenge</h3>
-                <p className="text-sm text-slate-300 leading-relaxed font-normal">{info.challenge}</p>
+                <h3 className="text-2xl font-extrabold text-[#1a110a]">The Business Challenge</h3>
+                <p className="text-sm text-slate-600 leading-relaxed font-normal">{info.challenge}</p>
               </div>
 
-              <div className="p-8 rounded-3xl bg-gradient-to-br from-[#092B80] to-[#1866EC] text-white space-y-4">
-                <div className="w-10 h-10 rounded-xl bg-blue-900/80 border border-blue-400/30 flex items-center justify-center text-sky-300">
+              <div className="p-8 rounded-3xl bg-white text-[#1a110a] space-y-4">
+                <div className="w-10 h-10 rounded-xl bg-white border border-[#b8862b]/25 flex items-center justify-center text-[#9a6b17]">
                   <Zap className="w-5 h-5" />
                 </div>
-                <h3 className="text-2xl font-extrabold text-white">Sparrow's Technical Solution</h3>
-                <p className="text-sm text-blue-100 leading-relaxed font-normal">{info.solution}</p>
+                <h3 className="text-2xl font-extrabold text-[#1a110a]">Sparrow's Technical Solution</h3>
+                <p className="text-sm text-[#4a3c2d] leading-relaxed font-normal">{info.solution}</p>
               </div>
             </div>
 
@@ -311,14 +311,14 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
               </div>
 
               {info.image ? (
-                <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-2xl bg-slate-950">
+                <div className="rounded-3xl overflow-hidden border border-slate-200 shadow-2xl bg-white">
                   <img src={info.image} alt={`${info.title} user interface screenshot`} loading="lazy" className="w-full h-auto max-h-[500px] object-cover" />
                 </div>
               ) : (
-                <div className="rounded-3xl bg-slate-950 p-12 border border-slate-800 text-center space-y-4 text-white">
-                  <ShieldCheck className="w-14 h-14 text-sky-300 mx-auto" />
-                  <div className="text-lg font-bold text-white">Confidential Enterprise System</div>
-                  <div className="text-xs text-blue-200 max-w-md mx-auto">Restricted Multi-Role Admin Access &amp; Secured Workflow Triggers</div>
+                <div className="rounded-3xl bg-white p-12 border border-[#b8862b]/25 text-center space-y-4 text-[#1a110a]">
+                  <ShieldCheck className="w-14 h-14 text-[#9a6b17] mx-auto" />
+                  <div className="text-lg font-bold text-[#1a110a]">Confidential Enterprise System</div>
+                  <div className="text-xs text-[#655644] max-w-md mx-auto">Restricted Multi-Role Admin Access &amp; Secured Workflow Triggers</div>
                 </div>
               )}
             </div>
@@ -348,7 +348,7 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
             {/* Related Services & Locations Internal Links */}
             <div className="pt-8 border-t border-slate-200 grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
               <div className="space-y-3">
-                <h4 className="text-xs font-mono font-bold text-slate-400 uppercase tracking-widest">Related Technology Services</h4>
+                <h4 className="text-xs font-mono font-bold text-slate-600 uppercase tracking-widest">Related Technology Services</h4>
                 <div className="flex flex-wrap gap-2">
                   {info.relatedServices.map((s, idx) => (
                     <button
@@ -366,7 +366,7 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
               </div>
 
               <div className="space-y-3">
-                <h4 className="text-xs font-mono font-bold text-slate-400 uppercase tracking-widest">Related Service Hubs</h4>
+                <h4 className="text-xs font-mono font-bold text-slate-600 uppercase tracking-widest">Related Service Hubs</h4>
                 <div className="flex flex-wrap gap-2">
                   {info.relatedLocations.map((l, idx) => (
                     <button
@@ -388,11 +388,11 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
         </section>
 
         {/* Bottom CTA Banner */}
-        <section className="py-16 bg-[#08225C] text-white text-center space-y-6 px-6">
-          <h2 className="text-3xl font-extrabold text-white">
+        <section className="py-16 bg-white text-[#1a110a] text-center space-y-6 px-6">
+          <h2 className="text-3xl font-extrabold text-[#1a110a]">
             Build a Similar Solution for Your Enterprise
           </h2>
-          <p className="text-blue-100 text-sm max-w-xl mx-auto">
+          <p className="text-[#4a3c2d] text-sm max-w-xl mx-auto">
             Contact Sparrow IT &amp; Digital Solutions today to schedule a technical architecture consultation.
           </p>
 

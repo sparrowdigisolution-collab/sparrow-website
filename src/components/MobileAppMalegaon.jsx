@@ -237,20 +237,20 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
   const nearbyCities = ['Malegaon HQ', 'Nashik', 'Dhule', 'Manmad', 'Nandgaon', 'Yeola'];
 
   return (
-    <div className="pt-28 pb-20 bg-[#0A2540] text-slate-100 min-h-screen font-sans">
+    <div className="pt-28 pb-20 bg-[#f6efe2] text-slate-800 min-h-screen font-sans">
       
       {/* 1. Hero Section */}
       <section className="site-container text-center space-y-6">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider">
-          <MapPin className="w-3.5 h-3.5 text-sky-400" />
-          <span>[ MALEGAON MOBILE ENGINEERING HUB ]</span>
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+          <MapPin className="w-3.5 h-3.5 text-[#9a6b17]" />
+          <span>MALEGAON MOBILE ENGINEERING HUB</span>
         </div>
 
-        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight max-w-4xl mx-auto">
-          Mobile App Development Company in <span className="text-[#38BDF8]">Malegaon</span>
+        <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#1a110a] tracking-tight leading-tight max-w-4xl mx-auto">
+          Mobile App Development Company in <span className="text-[#c9973a]">Malegaon</span>
         </h1>
 
-        <p className="text-base sm:text-xl text-blue-100 max-w-3xl mx-auto leading-relaxed font-normal">
+        <p className="text-base sm:text-xl text-[#4a3c2d] max-w-3xl mx-auto leading-relaxed font-normal">
           Sparrow IT &amp; Digital Solutions designs and develops high-performance Android and iOS mobile applications for businesses, enterprise teams, and growing startups in Malegaon and across Maharashtra.
         </p>
 
@@ -258,7 +258,7 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
           <LetsTalkButton onClick={() => onOpenContact('Mobile App Development in Malegaon')} label="Start Your Mobile App" size="md" />
           <button
             onClick={() => onNavigate('/software-company-in-malegaon/')}
-            className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-xs uppercase tracking-wider transition-all cursor-pointer"
+            className="px-6 py-3 rounded-xl bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] font-semibold text-xs uppercase tracking-wider transition-all cursor-pointer"
           >
             Software Company Malegaon &rarr;
           </button>
@@ -267,23 +267,23 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
 
       {/* 2. Regional Coverage Footprint Banner */}
       <section className="mt-20 site-container">
-        <div className="p-8 sm:p-10 rounded-3xl bg-blue-950/70 border border-blue-400/30 text-left space-y-5">
-          <div className="flex items-center gap-2 text-xs font-mono text-sky-300 font-bold uppercase tracking-widest">
-            <Navigation className="w-4 h-4 text-sky-400" />
+        <div className="p-8 sm:p-10 rounded-3xl bg-white border border-[#b8862b]/25 text-left space-y-5">
+          <div className="flex items-center gap-2 text-xs font-mono text-[#9a6b17] font-bold uppercase tracking-widest">
+            <Navigation className="w-4 h-4 text-[#9a6b17]" />
             <span>REGIONAL MOBILE APP PARTNER</span>
           </div>
 
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1a110a]">
             Engineering Mobile Apps for Businesses in Malegaon &amp; Nearby Cities
           </h2>
 
-          <p className="text-blue-100 text-sm sm:text-base leading-relaxed">
+          <p className="text-[#4a3c2d] text-sm sm:text-base leading-relaxed">
             Based in Malegaon, Sparrow combines modern mobile app architecture with deep regional understanding. We build custom Android and iOS applications for local retail brands, commercial enterprises, field logistics teams, and service startups across Malegaon, Nashik, Dhule, Manmad, Nandgaon, and Yeola.
           </p>
 
           <div className="flex flex-wrap items-center gap-2 pt-2">
             {nearbyCities.map((city, idx) => (
-              <span key={idx} className="px-3 py-1 rounded-lg bg-blue-900/60 border border-blue-400/20 text-xs font-mono text-sky-200">
+              <span key={idx} className="px-3 py-1 rounded-lg bg-white border border-[#b8862b]/25 text-xs font-mono text-[#9a6b17]">
                 {city}
               </span>
             ))}
@@ -294,13 +294,13 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
       {/* 3. Core Mobile Solutions Grid */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ MOBILE APP SOLUTIONS ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            MOBILE APP SOLUTIONS
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Mobile Development Capabilities
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             From consumer iOS &amp; Android apps to enterprise field workforce tools.
           </p>
         </div>
@@ -309,13 +309,13 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
           {mobileSolutions.map((item, i) => {
             const Icon = item.icon;
             return (
-              <div key={i} className="p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-4 hover:border-sky-400/50 transition-all flex flex-col justify-between">
+              <div key={i} className="p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-4 hover:border-[#b8862b]/25 transition-all flex flex-col justify-between">
                 <div className="space-y-4">
-                  <div className="w-12 h-12 rounded-2xl bg-blue-900/80 border border-blue-400/30 flex items-center justify-center text-sky-400">
+                  <div className="w-12 h-12 rounded-2xl bg-white border border-[#b8862b]/25 flex items-center justify-center text-[#9a6b17]">
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-bold text-white">{item.title}</h3>
-                  <p className="text-xs sm:text-sm text-blue-100 leading-relaxed font-normal">{item.desc}</p>
+                  <h3 className="text-xl font-bold text-[#1a110a]">{item.title}</h3>
+                  <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed font-normal">{item.desc}</p>
                 </div>
               </div>
             );
@@ -326,26 +326,26 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
       {/* 4. 6-Step Development Process */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ MOBILE ENGINEERING PIPELINE ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            MOBILE ENGINEERING PIPELINE
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Our Development Process
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             Idea &rarr; UX/UI &rarr; Development &rarr; Testing &rarr; Launch &rarr; Support
           </p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {processSteps.map((s, idx) => (
-            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-blue-950/60 border border-blue-400/20 flex items-start gap-5">
-              <div className="text-2xl font-mono font-extrabold text-sky-400 shrink-0">
+            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-white border border-[#b8862b]/25 flex items-start gap-5">
+              <div className="text-2xl font-mono font-extrabold text-[#9a6b17] shrink-0">
                 {s.step}
               </div>
               <div className="space-y-1">
-                <h3 className="text-lg font-bold text-white">{s.title}</h3>
-                <p className="text-xs sm:text-sm text-blue-100 leading-relaxed">{s.desc}</p>
+                <h3 className="text-lg font-bold text-[#1a110a]">{s.title}</h3>
+                <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed">{s.desc}</p>
               </div>
             </div>
           ))}
@@ -355,13 +355,13 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
       {/* 5. Why Businesses Choose Sparrow */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ THE MOBILE ADVANTAGE ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            THE MOBILE ADVANTAGE
           </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Why Choose Sparrow for Mobile Engineering
           </h2>
-          <p className="text-blue-100 text-sm sm:text-base">
+          <p className="text-[#4a3c2d] text-sm sm:text-base">
             High performance, robust security, and reliable post-launch publishing support.
           </p>
         </div>
@@ -370,14 +370,14 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
           {whyChooseUs.map((w, i) => {
             const Icon = w.icon;
             return (
-              <div key={i} className="p-6 sm:p-8 rounded-3xl bg-blue-950/60 border border-blue-400/20 space-y-3">
+              <div key={i} className="p-6 sm:p-8 rounded-3xl bg-white border border-[#b8862b]/25 space-y-3">
                 <div className="flex items-center gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-900/80 border border-blue-400/30 flex items-center justify-center text-sky-400">
+                  <div className="w-10 h-10 rounded-xl bg-white border border-[#b8862b]/25 flex items-center justify-center text-[#9a6b17]">
                     <Icon className="w-5 h-5" />
                   </div>
-                  <h3 className="text-lg font-bold text-white">{w.title}</h3>
+                  <h3 className="text-lg font-bold text-[#1a110a]">{w.title}</h3>
                 </div>
-                <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-13">{w.desc}</p>
+                <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-13">{w.desc}</p>
               </div>
             );
           })}
@@ -387,20 +387,20 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
       {/* 6. Mobile Tech Stack */}
       <section className="mt-20 site-container text-center space-y-8">
         <div className="max-w-2xl mx-auto space-y-3">
-          <span className="text-xs font-mono font-bold text-sky-300 uppercase tracking-widest">
-            [ MOBILE TECHNOLOGY STACK ]
+          <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
+            MOBILE TECHNOLOGY STACK
           </span>
-          <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1a110a]">
             Proven Mobile Tooling
           </h2>
-          <p className="text-blue-100 text-xs sm:text-sm">
+          <p className="text-[#4a3c2d] text-xs sm:text-sm">
             We build with type-safe, industry-standard mobile frameworks for iOS and Android scalability.
           </p>
         </div>
 
         <div className="flex flex-wrap items-center justify-center gap-3 max-w-3xl mx-auto">
           {techStack.map((tech, i) => (
-            <span key={i} className="px-4 py-2 rounded-xl bg-blue-900/60 border border-blue-400/30 text-xs font-mono font-semibold text-white">
+            <span key={i} className="px-4 py-2 rounded-xl bg-white border border-[#b8862b]/25 text-xs font-mono font-semibold text-[#1a110a]">
               {tech}
             </span>
           ))}
@@ -410,23 +410,23 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
       {/* 7. FAQ Section */}
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-blue-900/60 border border-blue-400/30 text-sky-300 text-xs font-mono font-bold uppercase tracking-wider">
-            <HelpCircle className="w-3.5 h-3.5 text-sky-400" />
-            <span>[ FREQUENTLY ASKED QUESTIONS ]</span>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
+            <HelpCircle className="w-3.5 h-3.5 text-[#9a6b17]" />
+            <span>FREQUENTLY ASKED QUESTIONS</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Mobile App Development FAQs
           </h2>
         </div>
 
         <div className="space-y-4 max-w-4xl mx-auto">
           {faqs.map((faq, idx) => (
-            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-blue-950/60 border border-blue-400/20 space-y-3">
-              <h3 className="text-base sm:text-lg font-bold text-white flex items-start gap-3">
-                <span className="text-sky-400 font-mono text-sm shrink-0 mt-0.5">Q{idx + 1}.</span>
+            <div key={idx} className="p-6 sm:p-8 rounded-2xl bg-white border border-[#b8862b]/25 space-y-3">
+              <h3 className="text-base sm:text-lg font-bold text-[#1a110a] flex items-start gap-3">
+                <span className="text-[#9a6b17] font-mono text-sm shrink-0 mt-0.5">Q{idx + 1}.</span>
                 <span>{faq.q}</span>
               </h3>
-              <p className="text-xs sm:text-sm text-blue-100 leading-relaxed pl-8">{faq.a}</p>
+              <p className="text-xs sm:text-sm text-[#4a3c2d] leading-relaxed pl-8">{faq.a}</p>
             </div>
           ))}
         </div>
@@ -434,17 +434,17 @@ export default function MobileAppMalegaon({ onOpenContact, onNavigate }) {
 
       {/* 8. Final Call to Action */}
       <section className="mt-20 site-container">
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-[#092B80] via-[#1866EC] to-[#0A2540] border border-blue-400/30 text-white text-center space-y-6 shadow-2xl">
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
+        <div className="p-8 sm:p-12 rounded-3xl bg-white border border-[#b8862b]/25 text-[#1a110a] text-center space-y-6 shadow-2xl">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Ready to Build Your Mobile Application?
           </h2>
-          <p className="text-sm sm:text-base text-blue-100 max-w-xl mx-auto font-normal leading-relaxed">
+          <p className="text-sm sm:text-base text-[#4a3c2d] max-w-xl mx-auto font-normal leading-relaxed">
             Contact Sparrow IT &amp; Digital Solutions today to schedule a mobile app architectural roadmap consultation.
           </p>
 
-          <div className="p-4 rounded-2xl bg-blue-950/80 border border-blue-400/30 max-w-md mx-auto text-xs font-mono space-y-1">
-            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-sky-300 font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-sky-300 font-bold hover:underline">8806413189</a></div>
-            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-sky-300 font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
+          <div className="p-4 rounded-2xl bg-white border border-[#b8862b]/25 max-w-md mx-auto text-xs font-mono space-y-1">
+            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-[#9a6b17] font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-[#9a6b17] font-bold hover:underline">8806413189</a></div>
+            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-[#9a6b17] font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
           </div>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
