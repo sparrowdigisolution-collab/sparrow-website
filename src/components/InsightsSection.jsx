@@ -200,6 +200,10 @@ How Custom ERP Software Solves Regional Bottlenecks:
               transition={{ duration: 0.4, delay: idx * 0.08 }}
               className="p-7 rounded-3xl bg-white border border-[#b8862b]/25 hover:border-[#b8862b]/25 transition-all flex flex-col justify-between space-y-6 text-left group cursor-pointer"
               onClick={() => setSelectedArticle(art)}
+              role="button"
+              tabIndex={0}
+              aria-label={`Read article: ${art.title}`}
+              onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); setSelectedArticle(art); } }}
             >
               <div className="space-y-4">
                 <div className="flex items-center justify-between text-xs font-mono text-[#9a6b17]">
@@ -242,13 +246,14 @@ How Custom ERP Software Solves Regional Bottlenecks:
             >
               <button
                 onClick={() => setSelectedArticle(null)}
-                className="absolute top-6 right-6 p-2 rounded-xl bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] cursor-pointer"
+                aria-label="Close article"
+                className="absolute top-5 right-5 sm:top-6 sm:right-6 p-2 rounded-xl bg-white hover:bg-white border border-[#b8862b]/25 text-[#1a110a] cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
 
               <div className="space-y-3">
-                <div className="flex items-center gap-3 text-xs font-mono text-[#9a6b17]">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-2 pr-12 text-xs font-mono text-[#9a6b17]">
                   <span className="px-3 py-1 rounded-md bg-white border border-[#b8862b]/25 font-bold">
                     {selectedArticle.tag}
                   </span>

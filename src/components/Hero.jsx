@@ -100,14 +100,14 @@ export default function Hero({ onOpenContact }) {
 
             {/* Haptiq Centered Play Video Translucent Pill Button */}
             {!isPlaying && (
-              <div className="absolute inset-0 bg-slate-950/20 flex items-center justify-center transition-all group-hover:bg-slate-950/30">
+              <button type="button" aria-label="Play the Sparrow brand video" onClick={(e) => { e.stopPropagation(); togglePlay(); }} className="absolute inset-0 w-full bg-slate-950/20 flex items-center justify-center transition-all group-hover:bg-slate-950/30 cursor-pointer focus:outline-none focus-visible:ring-4 focus-visible:ring-[#e3b659]/70 rounded-2xl">
                 <div className="px-5 py-2.5 rounded-full bg-slate-900/70 hover:bg-slate-900/90 backdrop-blur-md border border-white/30 text-white font-semibold text-xs sm:text-sm flex items-center gap-2 shadow-2xl transition-all group-hover:scale-105">
                   <div className="w-5 h-5 rounded-full border border-white/60 flex items-center justify-center text-white">
                     <Play className="w-2.5 h-2.5 fill-current ml-0.5" />
                   </div>
                   <span>Play Video</span>
                 </div>
-              </div>
+              </button>
             )}
           </div>
         </motion.div>

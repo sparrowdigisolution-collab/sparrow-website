@@ -7,6 +7,7 @@ import { CheckCircle2, Loader2 } from 'lucide-react';
 const HCAPTCHA_SITE_KEY = '50b2fe65-b00b-4b9e-ad62-3ba471098be2';
 import confetti from 'canvas-confetti';
 import { PolicyModal } from './Footer';
+import { WEB3FORMS_KEY } from '../config/forms';
 
 export default function ContactPage({ isOpen, onClose, initialService = '', footer = null }) {
   const [formData, setFormData] = useState({
@@ -22,6 +23,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
   const [status, setStatus] = useState('idle');
   const [captchaToken, setCaptchaToken] = useState('');
   const [showPrivacy, setShowPrivacy] = useState(false);
+  const [errorDetail, setErrorDetail] = useState('');
   const captchaRef = useRef(null);
 
   useEffect(() => {
@@ -54,7 +56,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
     const { name, value, type, checked } = e.target;
     setFormData((prev) => ({
       ...prev,
-      [name]: type === 'checkbox' ? checked : value,
+      [name]: type === 'checkbox' ? checked : name === 'phoneNumber' ? value.replace(/[^\d\s]/g, '').slice(0, 12) : value,
     }));
     if (errors[name]) {
       setErrors((prev) => ({ ...prev, [name]: '' }));
@@ -72,8 +74,11 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
       newErrors.email = 'Please enter a valid email address';
     }
 
-    if (!formData.phoneNumber.trim()) {
+    const phoneDigits = formData.phoneNumber.replace(/\D/g, '');
+    if (!phoneDigits) {
       newErrors.phoneNumber = 'Phone number is required';
+    } else if (!/^[6-9]\d{9}$/.test(phoneDigits)) {
+      newErrors.phoneNumber = 'Please enter a valid 10-digit mobile number';
     }
 
     if (!captchaToken) {
@@ -127,7 +132,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
           'Accept': 'application/json',
         },
         body: JSON.stringify({
-          access_key: '5561a0f6-7b24-4f01-b5ed-59fa3b174b12',
+          access_key: WEB3FORMS_KEY,
           to_email: 'sparrowdigisolution@gmail.com',
           subject: `🚨 New Lead: ${formData.fullName} - ${formData.jobTitle}`,
           from_name: 'Sparrow IT & Digital Solutions Website',
@@ -144,6 +149,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
     } catch (err) {
       // Never show success for a lead that was not delivered.
       console.error('Contact form delivery failed:', err);
+      setErrorDetail(err && err.message ? String(err.message).slice(0, 200) : 'Network error');
       setStatus('error');
       // A token is single-use: require a fresh check before retrying.
       captchaRef.current?.resetCaptcha();
@@ -329,6 +335,8 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
                     </div>
                     <input
                       type="tel"
+                      inputMode="numeric"
+                      autoComplete="tel-national"
                       name="phoneNumber"
                       value={formData.phoneNumber}
                       onChange={handleChange}
@@ -375,6 +383,9 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
                       <a href="https://wa.me/918421477238" target="_blank" rel="noopener noreferrer" className="underline font-semibold">WhatsApp / call 8421477238</a>{' '}
                       or <a href="mailto:sparrowdigisolution@gmail.com" className="underline font-semibold">sparrowdigisolution@gmail.com</a>.
                     </p>
+                    {errorDetail && (
+                      <p className="mt-2 text-xs text-red-600/80 break-words">Reason: {errorDetail}</p>
+                    )}
                   </div>
                 )}
 

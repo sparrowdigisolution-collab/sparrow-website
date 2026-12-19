@@ -3,6 +3,7 @@ import { Mail, X, ChevronRight, ArrowRight, Loader2, Check } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion';
 import { createPortal } from 'react-dom';
 import SparrowLogo from './SparrowLogo';
+import { WEB3FORMS_KEY } from '../config/forms';
 
 /* Brand glyphs (lucide-react ships no brand logos). */
 const svg = (d) => (props) => (
@@ -105,7 +106,6 @@ export function PolicyModal({ policy, onClose }) {
   );
 }
 
-const WEB3FORMS_KEY = '5561a0f6-7b24-4f01-b5ed-59fa3b174b12';
 
 function FooterHeading({ children }) {
   return <h3 className="text-[1.15rem] font-semibold text-[#1a110a] tracking-tight lg:whitespace-nowrap">{children}</h3>;
