@@ -391,8 +391,8 @@ export default function DigitalMarketingMalegaon({ onOpenContact, onNavigate }) 
           </p>
 
           <div className="p-4 rounded-2xl bg-white border border-[#b8862b]/25 max-w-md mx-auto text-xs font-mono space-y-1">
-            <div>Call / WhatsApp: <a href="tel:8421477238" className="text-[#9a6b17] font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="text-[#9a6b17] font-bold hover:underline">8806413189</a></div>
-            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="text-[#9a6b17] font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
+            <div>Call / WhatsApp: <a href="tel:8421477238" className="inline-block py-1.5 text-[#9a6b17] font-bold hover:underline">8421477238</a> / <a href="tel:8806413189" className="inline-block py-1.5 text-[#9a6b17] font-bold hover:underline">8806413189</a></div>
+            <div>Email: <a href="mailto:sparrowdigisolution@gmail.com" className="inline-block py-1.5 text-[#9a6b17] font-bold hover:underline">sparrowdigisolution@gmail.com</a></div>
           </div>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-4">

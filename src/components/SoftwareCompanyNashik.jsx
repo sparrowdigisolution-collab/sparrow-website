@@ -101,7 +101,7 @@ export default function SoftwareCompanyNashik({ onOpenContact, onNavigate }) {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <LetsTalkButton onClick={() => onOpenContact('Software Development in Nashik')} label="Start Your Project" size="md" />
-            <a href="tel:8421477238" className="px-5 py-2.5 rounded-xl bg-white hover:bg-white text-[#1a110a] font-semibold text-xs flex items-center gap-2">
+            <a href="tel:8421477238" className="inline-block py-1.5 px-5 py-2.5 rounded-xl bg-white hover:bg-white text-[#1a110a] font-semibold text-xs flex items-center gap-2">
               <Phone className="w-4 h-4 text-[#9a6b17]" />
               <span>Call: 8421477238</span>
             </a>

@@ -48,7 +48,7 @@ export default function LocationSection() {
                   window.dispatchEvent(new PopStateEvent('popstate'));
                   window.scrollTo({ top: 0, behavior: 'smooth' });
                 }}
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white hover:bg-white border border-[#b8862b]/25 hover:border-[#b8862b]/25 text-xs font-mono text-[#9a6b17] hover:text-[#1a110a] transition-all cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white hover:bg-white border border-[#b8862b]/25 hover:border-[#b8862b]/25 text-xs font-mono text-[#9a6b17] hover:text-[#1a110a] transition-all cursor-pointer"
               >
                 <Navigation className="w-3 h-3 text-[#9a6b17]" />
                 <span>{city.name}</span>

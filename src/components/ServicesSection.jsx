@@ -192,7 +192,7 @@ export default function ServicesSection({ onOpenContact }) {
                   <div className="pt-1">
                     <button
                       onClick={() => onOpenContact(svc.title)}
-                      className="inline-flex items-center gap-2 text-xs font-bold text-[#c9973a] hover:text-blue-800 transition-colors cursor-pointer group/link"
+                      className="inline-flex items-center gap-2 py-2.5 -my-1 text-sm font-bold text-[#9a6b17] hover:text-[#1a110a] transition-colors cursor-pointer group/link"
                     >
                       <span>Inquire About {svc.title.split(' ')[0]}</span>
                       <ArrowRight className="w-4 h-4 group-hover/link:translate-x-1 transition-transform" />

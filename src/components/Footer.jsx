@@ -44,13 +44,13 @@ function FooterHeading({ children }) {
 
 function LinkList({ items, onSelect }) {
   return (
-    <ul className="space-y-2.5">
+    <ul className="space-y-0.5">
       {items.map((item) => (
         <li key={item.label}>
           <button
             type="button"
             onClick={() => onSelect(item)}
-            className="group flex items-center gap-3 text-[1rem] text-[#2d1f13] hover:text-[#9a6b17] transition-colors cursor-pointer text-left lg:whitespace-nowrap"
+            className="group flex items-center gap-3 py-2 text-[1rem] text-[#2d1f13] hover:text-[#9a6b17] transition-colors cursor-pointer text-left lg:whitespace-nowrap"
           >
             <ChevronRight className="w-4 h-4 text-[#b8862b] shrink-0 transition-transform group-hover:translate-x-0.5" strokeWidth={2.25} />
             <span>{item.label}</span>
@@ -239,17 +239,17 @@ export default function Footer({ onOpenContact, onNavigate, onCloseOverlays }) {
           </defs>
           <path d="M0 130 C 120 110, 210 60, 260 0 L 260 12 C 205 72, 125 118, 18 130 Z" fill="url(#barSwoosh)" />
         </svg>
-        <div className="site-container relative py-4 flex flex-col md:flex-row items-center justify-between gap-4 text-[0.98rem] text-[#efe4cd]">
+        <div className="site-container relative py-4 flex flex-col lg:flex-row items-center justify-between gap-2 lg:gap-4 text-[0.98rem] text-[#efe4cd] text-center">
           <p>&copy; {new Date().getFullYear()} Sparrow IT &amp; Digital Solutions. All rights reserved.</p>
-          <nav aria-label="Legal" className="flex items-center md:pr-24">
+          <nav aria-label="Legal" className="flex flex-wrap items-center justify-center lg:pr-24">
             {[
               ['privacy', 'Privacy Policy'],
               ['terms', 'Terms of Service'],
               ['refund', 'Refund Policy'],
             ].map(([key, label], i) => (
               <React.Fragment key={key}>
-                {i > 0 && <span className="mx-5 h-5 w-px bg-[#b8862b]" aria-hidden="true" />}
-                <button onClick={() => setActivePolicy(key)} className="hover:text-[#e3b659] transition-colors cursor-pointer">
+                {i > 0 && <span className="mx-3 sm:mx-5 h-5 w-px bg-[#b8862b]" aria-hidden="true" />}
+                <button onClick={() => setActivePolicy(key)} className="py-2 whitespace-nowrap hover:text-[#e3b659] transition-colors cursor-pointer">
                   {label}
                 </button>
               </React.Fragment>

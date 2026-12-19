@@ -28,7 +28,7 @@ export default function FeaturedSolutions({ onOpenContact }) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="p-8 sm:p-12 rounded-3xl bg-white/95 text-slate-900 border border-blue-200 shadow-2xl space-y-8 max-w-5xl mx-auto backdrop-blur-xl"
+          className="p-5 sm:p-12 rounded-3xl bg-white/95 text-slate-900 border border-blue-200 shadow-2xl space-y-8 max-w-5xl mx-auto backdrop-blur-xl"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Copy */}
@@ -64,24 +64,24 @@ export default function FeaturedSolutions({ onOpenContact }) {
             </div>
 
             {/* Right Mockup Graphic */}
-            <div className="lg:col-span-7 bg-white text-[#1a110a] p-6 sm:p-8 rounded-2xl border border-[#b8862b]/25 shadow-xl space-y-4">
-              <div className="flex items-center justify-between border-b border-[#b8862b]/25 pb-3 text-xs font-mono">
+            <div className="lg:col-span-7 bg-white text-[#1a110a] p-4 sm:p-8 rounded-2xl border border-[#b8862b]/25 shadow-xl space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1 border-b border-[#b8862b]/25 pb-3 text-xs font-mono">
                 <span className="font-bold text-[#1a110a]">SPARROW MARKETING &amp; APP METRICS</span>
                 <span className="text-[#9a6b17] font-semibold">LIVE REPORTING</span>
               </div>
 
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
-                <div className="p-3.5 rounded-xl bg-white border border-[#b8862b]/25">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3">
+                <div className="p-3.5 rounded-xl bg-white border border-[#b8862b]/25 flex items-center justify-between gap-3 sm:block min-w-0">
                   <div className="text-[10px] font-mono text-slate-600 uppercase">Meta Ads ROAS</div>
-                  <div className="text-base font-bold text-[#9a6b17] mt-1">Tracked weekly</div>
+                  <div className="text-[15px] sm:text-base font-bold text-[#9a6b17] sm:mt-1 leading-snug text-right sm:text-left">Tracked weekly</div>
                 </div>
-                <div className="p-3.5 rounded-xl bg-slate-500/10 border border-[#b8862b]/25">
+                <div className="p-3.5 rounded-xl bg-slate-500/10 border border-[#b8862b]/25 flex items-center justify-between gap-3 sm:block min-w-0">
                   <div className="text-[10px] font-mono text-slate-600 uppercase">Google Ads CTR</div>
-                  <div className="text-base font-bold text-[#9a6b17] mt-1">Optimised daily</div>
+                  <div className="text-[15px] sm:text-base font-bold text-[#9a6b17] sm:mt-1 leading-snug text-right sm:text-left">Optimised daily</div>
                 </div>
-                <div className="p-3.5 rounded-xl bg-slate-500/10 border border-[#b8862b]/25">
+                <div className="p-3.5 rounded-xl bg-slate-500/10 border border-[#b8862b]/25 flex items-center justify-between gap-3 sm:block min-w-0">
                   <div className="text-[10px] font-mono text-slate-600 uppercase">App Uptime</div>
-                  <div className="text-base font-bold text-[#9a6b17] mt-1">Monitored</div>
+                  <div className="text-[15px] sm:text-base font-bold text-[#9a6b17] sm:mt-1 leading-snug text-right sm:text-left">Monitored</div>
                 </div>
               </div>
 

@@ -240,10 +240,10 @@ export default function ProductDetailPage({ product, onClose, onOpenContact, onN
           </div>
 
           {/* Key Metrics */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 pt-8">
             {info.stats.map((stat, idx) => (
-              <div key={idx} className="p-4 rounded-2xl bg-white border border-[#b8862b]/25 text-center">
-                <div className="text-xl sm:text-2xl font-extrabold text-[#1a110a]">{stat.val}</div>
+              <div key={idx} className="p-3 sm:p-4 rounded-2xl bg-white border border-[#b8862b]/25 text-center min-w-0">
+                <div className="text-lg sm:text-2xl font-extrabold text-[#1a110a] leading-tight break-words">{stat.val}</div>
                 <div className="text-[11px] font-mono text-[#9a6b17] uppercase mt-0.5">{stat.label}</div>
               </div>
             ))}

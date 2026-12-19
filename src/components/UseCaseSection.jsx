@@ -61,7 +61,7 @@ export default function UseCaseSection({ onOpenContact }) {
               <div className="pt-2">
                 <button
                   onClick={() => onOpenContact(item.title)}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#c9973a] hover:text-blue-800 transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-1.5 py-2.5 -my-1 text-sm font-bold text-[#9a6b17] hover:text-[#1a110a] transition-colors cursor-pointer"
                 >
                   <span>Explore Solution</span>
                   <ArrowUpRight className="w-4 h-4" />
