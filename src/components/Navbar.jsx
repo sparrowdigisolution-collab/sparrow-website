@@ -222,7 +222,7 @@ export default function Navbar({ onOpenContact, onNavigate, onCloseOverlays }) {
         {mobileMenuOpen && (
           <motion.nav
             aria-label="Mobile"
-            className="lg:hidden absolute inset-x-0 top-full bg-[#fbf7ef] border-b border-[#b8862b]/25 shadow-2xl max-h-[calc(100vh-72px)] overflow-y-auto"
+            className="lg:hidden absolute inset-x-0 top-full bg-[#fbf7ef] border-b border-[#b8862b]/25 shadow-2xl max-h-[calc(100dvh-100%)] overflow-y-auto overscroll-contain [-webkit-overflow-scrolling:touch]"
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
