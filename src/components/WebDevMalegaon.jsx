@@ -405,7 +405,7 @@ export default function WebDevMalegaon({ onOpenContact, onNavigate }) {
       <section className="mt-20 site-container text-center space-y-8">
         <div className="max-w-2xl mx-auto space-y-3">
           <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
-            [ TECHNOLOGY &amp; STACK ]
+            Technology &amp; Stack
           </span>
           <h2 className="text-2xl sm:text-3xl font-extrabold text-[#1a110a]">
             Modern Web Tooling

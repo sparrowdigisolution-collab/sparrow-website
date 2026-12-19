@@ -215,7 +215,7 @@ export default function MalegaonLocationPage({ onOpenContact, onNavigate }) {
       <section className="site-container text-center space-y-6">
         <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-[#9a6b17] text-xs font-mono font-bold uppercase tracking-wider">
           <MapPin className="w-3.5 h-3.5 text-[#9a6b17]" />
-          <span>[ MALEGAON HEADQUARTERS &amp; TECH HUB ]</span>
+          <span>Malegaon Headquarters &amp; Tech Hub</span>
         </div>
 
         <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-[#1a110a] tracking-tight leading-tight max-w-4xl mx-auto">
@@ -331,7 +331,7 @@ export default function MalegaonLocationPage({ onOpenContact, onNavigate }) {
       <section className="mt-20 site-container space-y-12 text-left">
         <div className="text-center max-w-3xl mx-auto space-y-3">
           <span className="text-xs font-mono font-bold text-[#9a6b17] uppercase tracking-widest">
-            [ LOCAL ADVANTAGE &amp; COLLABORATION ]
+            Local Advantage &amp; Collaboration
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#1a110a]">
             Dedicated Support for Malegaon Businesses
