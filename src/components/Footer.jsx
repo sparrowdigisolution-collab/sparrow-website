@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Mail, X, ChevronRight, ArrowRight, Loader2, Check } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { createPortal } from 'react-dom';
 import SparrowLogo from './SparrowLogo';
 
 /* Brand glyphs (lucide-react ships no brand logos). */
@@ -35,6 +36,74 @@ const quickLinks = [
   { label: 'Contact Us', action: 'contact' },
   { label: 'Blog', section: 'insights' },
 ];
+
+const titles = { privacy: 'Privacy Policy', terms: 'Terms of Service', refund: 'Refund & Cancellation Policy' };
+
+/* Shared policy pop-up, used by the footer and the contact form. */
+export function PolicyModal({ policy, onClose }) {
+  useEffect(() => {
+    if (!policy) return undefined;
+    const onKey = (e) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [policy, onClose]);
+
+  // Portal to <body> so it sits above the fixed navbar and any overlay.
+  return createPortal(
+    <AnimatePresence>
+      {policy && (
+        <div className="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-[#1a110a]/40 backdrop-blur-sm" onClick={() => onClose()}>
+          <motion.div
+            initial={{ opacity: 0, scale: 0.95 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.95 }}
+            onClick={(e) => e.stopPropagation()}
+            role="dialog"
+            aria-label={titles[policy]}
+            aria-modal="true"
+            className="bg-[#fbf7ef] border border-[#b8862b]/25 rounded-2xl max-w-2xl w-full p-6 sm:p-8 space-y-6 text-left relative max-h-[85vh] overflow-y-auto shadow-2xl"
+          >
+            <button
+              onClick={() => onClose()}
+              aria-label="Close"
+              className="absolute top-4 right-4 p-2 rounded-xl bg-white border border-[#b8862b]/25 text-[#1a110a] cursor-pointer"
+            >
+              <X className="w-5 h-5" />
+            </button>
+
+            {policy === 'privacy' && (
+              <div className="space-y-4">
+                <h3 className="text-xl font-bold text-[#1a110a]">Privacy Policy</h3>
+                <p className="text-sm text-[#655644] leading-relaxed">
+                  Sparrow IT &amp; Digital Solutions is committed to protecting your privacy. We collect client contact information solely for project communication, proposal generation, and service delivery. We do not sell or share your personal data with third-party marketers.
+                </p>
+              </div>
+            )}
+
+            {policy === 'terms' && (
+              <div className="space-y-4">
+                <h3 className="text-xl font-bold text-[#1a110a]">Terms of Service</h3>
+                <p className="text-sm text-[#655644] leading-relaxed">
+                  All software, custom code, and digital deliverables created by Sparrow IT &amp; Digital Solutions are developed under agreed project milestones. Clients maintain 100% full intellectual property ownership upon final milestone completion.
+                </p>
+              </div>
+            )}
+
+            {policy === 'refund' && (
+              <div className="space-y-4">
+                <h3 className="text-xl font-bold text-[#1a110a]">Refund &amp; Cancellation Policy</h3>
+                <p className="text-sm text-[#655644] leading-relaxed">
+                  Project deposits and milestone payments cover completed engineering sprints, wireframing, and custom code development. Refunds for milestone phases are handled transparently according to project contract terms.
+                </p>
+              </div>
+            )}
+          </motion.div>
+        </div>
+      )}
+    </AnimatePresence>,
+    document.body
+  );
+}
 
 const WEB3FORMS_KEY = '5561a0f6-7b24-4f01-b5ed-59fa3b174b12';
 
@@ -258,57 +327,7 @@ export default function Footer({ onOpenContact, onNavigate, onCloseOverlays }) {
         </div>
       </div>
 
-      {/* Policy Modal Overlay */}
-      <AnimatePresence>
-        {activePolicy && (
-          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#1a110a]/40 backdrop-blur-sm" onClick={() => setActivePolicy(null)}>
-            <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.95 }}
-              onClick={(e) => e.stopPropagation()}
-              role="dialog"
-              aria-modal="true"
-              className="bg-[#fbf7ef] border border-[#b8862b]/25 rounded-2xl max-w-2xl w-full p-6 sm:p-8 space-y-6 text-left relative max-h-[85vh] overflow-y-auto shadow-2xl"
-            >
-              <button
-                onClick={() => setActivePolicy(null)}
-                aria-label="Close"
-                className="absolute top-4 right-4 p-2 rounded-xl bg-white border border-[#b8862b]/25 text-[#1a110a] cursor-pointer"
-              >
-                <X className="w-5 h-5" />
-              </button>
-
-              {activePolicy === 'privacy' && (
-                <div className="space-y-4">
-                  <h3 className="text-xl font-bold text-[#1a110a]">Privacy Policy</h3>
-                  <p className="text-sm text-[#655644] leading-relaxed">
-                    Sparrow IT &amp; Digital Solutions is committed to protecting your privacy. We collect client contact information solely for project communication, proposal generation, and service delivery. We do not sell or share your personal data with third-party marketers.
-                  </p>
-                </div>
-              )}
-
-              {activePolicy === 'terms' && (
-                <div className="space-y-4">
-                  <h3 className="text-xl font-bold text-[#1a110a]">Terms of Service</h3>
-                  <p className="text-sm text-[#655644] leading-relaxed">
-                    All software, custom code, and digital deliverables created by Sparrow IT &amp; Digital Solutions are developed under agreed project milestones. Clients maintain 100% full intellectual property ownership upon final milestone completion.
-                  </p>
-                </div>
-              )}
-
-              {activePolicy === 'refund' && (
-                <div className="space-y-4">
-                  <h3 className="text-xl font-bold text-[#1a110a]">Refund &amp; Cancellation Policy</h3>
-                  <p className="text-sm text-[#655644] leading-relaxed">
-                    Project deposits and milestone payments cover completed engineering sprints, wireframing, and custom code development. Refunds for milestone phases are handled transparently according to project contract terms.
-                  </p>
-                </div>
-              )}
-            </motion.div>
-          </div>
-        )}
-      </AnimatePresence>
+      <PolicyModal policy={activePolicy} onClose={() => setActivePolicy(null)} />
     </footer>
   );
 }

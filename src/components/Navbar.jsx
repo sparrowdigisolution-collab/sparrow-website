@@ -29,6 +29,9 @@ const projects = [
   { name: 'Police City Management', desc: 'Governance & shop directory system', path: '/projects/police-city-management/', icon: ShieldCheck },
 ];
 
+const mobileRow = 'w-full flex items-center justify-between py-4 px-1 text-left text-[15px] font-semibold uppercase tracking-[0.08em] text-[#2d1f13] hover:text-[#9a6b17] transition-colors cursor-pointer';
+const mobileSubRow = 'w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-left text-[15px] font-medium text-[#2d1f13] hover:bg-white hover:text-[#9a6b17] transition-colors cursor-pointer';
+
 const linkText = 'text-[13px] font-semibold uppercase tracking-[0.08em] text-[#4a3c2d] hover:text-[#1a110a] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#b8862b]/50 focus-visible:ring-offset-2 focus-visible:ring-offset-[#f6efe2] rounded-md transition-colors';
 
 function MenuItem({ item, onPick }) {
@@ -57,6 +60,7 @@ export default function Navbar({ onOpenContact, onNavigate, onCloseOverlays }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [openMenu, setOpenMenu] = useState(null); // 'services' | 'work' | null
+  const [mobileSection, setMobileSection] = useState(null); // expanded group in the mobile menu
   const navRef = useRef(null);
 
   useEffect(() => {
@@ -80,7 +84,8 @@ export default function Navbar({ onOpenContact, onNavigate, onCloseOverlays }) {
     return () => { document.body.style.overflow = ''; };
   }, [mobileMenuOpen]);
 
-  const closeAll = () => { setOpenMenu(null); setMobileMenuOpen(false); };
+  const closeAll = () => { setOpenMenu(null); setMobileMenuOpen(false); setMobileSection(null); };
+  const toggleMobile = (id) => setMobileSection((cur) => (cur === id ? null : id));
 
   const go = (path) => {
     closeAll();
@@ -222,48 +227,83 @@ export default function Navbar({ onOpenContact, onNavigate, onCloseOverlays }) {
         {mobileMenuOpen && (
           <motion.nav
             aria-label="Mobile"
-            className="lg:hidden absolute inset-x-0 top-full bg-[#fbf7ef] border-b border-[#b8862b]/25 shadow-2xl max-h-[calc(100dvh-100%)] overflow-y-auto overscroll-contain [-webkit-overflow-scrolling:touch]"
+            className="lg:hidden absolute inset-x-0 top-full bg-[#fbf7ef] border-b border-[#b8862b]/25 shadow-2xl max-h-[calc(100dvh-100%)] flex flex-col"
             initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
           >
-            <div className="site-container py-6 space-y-6 text-[#1a110a]">
-              <div>
-                <div className={sectionLabel}>Services</div>
-                {services.map((s) => (
-                  <button key={s.name} type="button" onClick={() => go(s.path)} className="w-full flex items-center gap-3 px-3 py-2.5 text-left text-[15px] font-medium hover:text-[#9a6b17]">
-                    <s.icon className="w-4 h-4 text-[#a1721f]" /> {s.name}
+            <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain">
+              {/* Same links, same order as the desktop bar */}
+              <ul className="site-container py-2 text-[#1a110a] divide-y divide-[#efe4cd]">
+                <li>
+                  <button type="button" onClick={() => go('/')} className={mobileRow}>Home</button>
+                </li>
+
+                <li>
+                  <button type="button" onClick={() => toggleMobile('services')} aria-expanded={mobileSection === 'services'} className={mobileRow}>
+                    <span>Services</span>
+                    <ChevronDown className={`w-5 h-5 text-[#a1721f] transition-transform duration-200 ${mobileSection === 'services' ? 'rotate-180' : ''}`} />
                   </button>
-                ))}
-              </div>
+                  <AnimatePresence initial={false}>
+                    {mobileSection === 'services' && (
+                      <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.2 }} className="overflow-hidden">
+                        <div className="pb-4 space-y-1">
+                          {services.map((s) => (
+                            <button key={s.name} type="button" onClick={() => go(s.path)} className={mobileSubRow}>
+                              <s.icon className="w-4 h-4 text-[#a1721f] shrink-0" /> {s.name}
+                            </button>
+                          ))}
+                          <div className="px-3 pt-3 pb-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#a1721f]">Areas we serve</div>
+                          <div className="flex flex-wrap gap-2 px-3">
+                            {locations.map((l) => (
+                              <button key={l.name} type="button" onClick={() => go(l.path)} className="px-3.5 py-2 rounded-full bg-white border border-[#b8862b]/25 text-sm hover:text-[#9a6b17]">
+                                {l.name}
+                              </button>
+                            ))}
+                          </div>
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </li>
 
-              <div>
-                <div className={sectionLabel}>Our Work</div>
-                {projects.map((p) => (
-                  <button key={p.name} type="button" onClick={() => go(p.path)} className="w-full flex items-center gap-3 px-3 py-2.5 text-left text-[15px] font-medium hover:text-[#9a6b17]">
-                    <p.icon className="w-4 h-4 text-[#a1721f]" /> {p.name}
+                <li>
+                  <button type="button" onClick={() => toggleMobile('work')} aria-expanded={mobileSection === 'work'} className={mobileRow}>
+                    <span>Our Work</span>
+                    <ChevronDown className={`w-5 h-5 text-[#a1721f] transition-transform duration-200 ${mobileSection === 'work' ? 'rotate-180' : ''}`} />
                   </button>
-                ))}
-              </div>
+                  <AnimatePresence initial={false}>
+                    {mobileSection === 'work' && (
+                      <motion.div initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} transition={{ duration: 0.2 }} className="overflow-hidden">
+                        <div className="pb-4 space-y-1">
+                          {projects.map((p) => (
+                            <button key={p.name} type="button" onClick={() => go(p.path)} className={mobileSubRow}>
+                              <p.icon className="w-4 h-4 text-[#a1721f] shrink-0" /> {p.name}
+                            </button>
+                          ))}
+                          <button type="button" onClick={() => goToSection('projects')} className={`${mobileSubRow} font-semibold text-[#9a6b17]`}>
+                            View all work <ArrowRight className="w-4 h-4" />
+                          </button>
+                        </div>
+                      </motion.div>
+                    )}
+                  </AnimatePresence>
+                </li>
 
-              <div>
-                <div className={sectionLabel}>Areas we serve</div>
-                <div className="flex flex-wrap gap-2 px-3 pt-2">
-                  {locations.map((l) => (
-                    <button key={l.name} type="button" onClick={() => go(l.path)} className="px-3 py-1.5 rounded-full bg-white border border-[#b8862b]/25 text-sm hover:text-[#9a6b17]">
-                      {l.name}
-                    </button>
-                  ))}
-                </div>
-              </div>
+                <li>
+                  <button type="button" onClick={() => goToSection('about')} className={mobileRow}>About</button>
+                </li>
+                <li>
+                  <button type="button" onClick={() => goToSection('insights')} className={mobileRow}>Insights</button>
+                </li>
+                <li>
+                  <button type="button" onClick={openContact} className={mobileRow}>Contact</button>
+                </li>
+              </ul>
+            </div>
 
-              <div className="grid grid-cols-4 gap-2 border-t border-[#efe4cd] pt-5">
-                <button type="button" onClick={() => go('/')} className="py-2 text-sm font-semibold">Home</button>
-                <button type="button" onClick={() => goToSection('about')} className="py-2 text-sm font-semibold">About</button>
-                <button type="button" onClick={() => goToSection('insights')} className="py-2 text-sm font-semibold">Insights</button>
-                <button type="button" onClick={openContact} className="py-2 text-sm font-semibold">Contact</button>
-              </div>
-
+            {/* CTA pinned to the bottom of the menu */}
+            <div className="shrink-0 border-t border-[#efe4cd] bg-[#fbf7ef] px-4 sm:px-6 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
               <LetsTalkButton onClick={openContact} label="Let's talk" size="md" className="w-full" />
             </div>
           </motion.nav>

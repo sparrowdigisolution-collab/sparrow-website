@@ -6,6 +6,7 @@ import { CheckCircle2, Loader2 } from 'lucide-react';
 // Web3Forms' free hCaptcha site key: Web3Forms verifies the token server-side.
 const HCAPTCHA_SITE_KEY = '50b2fe65-b00b-4b9e-ad62-3ba471098be2';
 import confetti from 'canvas-confetti';
+import { PolicyModal } from './Footer';
 
 export default function ContactPage({ isOpen, onClose, initialService = '', footer = null }) {
   const [formData, setFormData] = useState({
@@ -20,6 +21,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
   const [errors, setErrors] = useState({});
   const [status, setStatus] = useState('idle');
   const [captchaToken, setCaptchaToken] = useState('');
+  const [showPrivacy, setShowPrivacy] = useState(false);
   const captchaRef = useRef(null);
 
   useEffect(() => {
@@ -362,7 +364,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
 
                 {/* Privacy Disclaimer */}
                 <p className="text-[11px] text-slate-500 leading-relaxed pt-1">
-                  Sparrow needs the contact information you provide to us to contact you about our products and services. To learn more, review our <a href="#" className="text-blue-600 underline font-semibold">Privacy Policy</a>.
+                  Sparrow needs the contact information you provide to us to contact you about our products and services. To learn more, review our <button type="button" onClick={() => setShowPrivacy(true)} className="text-[#9a6b17] underline underline-offset-2 font-semibold hover:text-[#1a110a] cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-[#b8862b]/50 rounded">Privacy Policy</button>.
                 </p>
 
                 {status === 'error' && (
@@ -400,6 +402,7 @@ export default function ContactPage({ isOpen, onClose, initialService = '', foot
 
         {/* Full site footer */}
         {footer}
+        <PolicyModal policy={showPrivacy ? 'privacy' : null} onClose={() => setShowPrivacy(false)} />
       </motion.div>
     </AnimatePresence>
   );
